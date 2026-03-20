@@ -1,0 +1,339 @@
+- generic [active] [ref=e1]:
+  - img "icon"
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#MainContent"
+  - list [ref=e5]:
+    - generic [ref=e7]:
+      - listitem [ref=e8]: NEW LAUNCH
+      - listitem [ref=e9]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e10]: NEW LAUNCH
+      - listitem [ref=e11]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e12]: NEW LAUNCH
+      - listitem [ref=e13]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e14]: NEW LAUNCH
+      - listitem [ref=e15]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e16]: NEW LAUNCH
+      - listitem [ref=e17]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e18]: NEW LAUNCH
+      - listitem [ref=e19]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e20]: NEW LAUNCH
+      - listitem [ref=e21]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e22]: NEW LAUNCH
+      - listitem [ref=e23]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e24]: NEW LAUNCH
+      - listitem [ref=e25]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+  - banner [ref=e28]:
+    - group [ref=e30]:
+      - button "Menu" [ref=e31] [cursor=pointer]:
+        - img [ref=e33]
+    - link "thegoodbug" [ref=e37] [cursor=pointer]:
+      - /url: /
+      - img "thegoodbug" [ref=e38]
+    - generic [ref=e39]:
+      - group [ref=e41]:
+        - button "Search" [ref=e42] [cursor=pointer]:
+          - img [ref=e44]
+      - link "Log in" [ref=e46] [cursor=pointer]:
+        - /url: /account/login
+        - img [ref=e47]
+        - generic [ref=e50]: Log in
+      - button "Cart" [ref=e51] [cursor=pointer]:
+        - img [ref=e52]
+        - generic [ref=e54]: Cart
+  - main [ref=e55]:
+    - generic [ref=e59]:
+      - heading "Collections" [level=1] [ref=e60]
+      - list [ref=e61]:
+        - listitem [ref=e62]:
+          - heading "Acidity & Indigestion" [level=3] [ref=e71]:
+            - link "Acidity & Indigestion" [ref=e72] [cursor=pointer]:
+              - /url: /collections/acidity-indigestion
+              - text: Acidity & Indigestion
+              - img [ref=e74]
+        - listitem [ref=e75]:
+          - heading "Best Sellers" [level=3] [ref=e84]:
+            - link "Best Sellers" [ref=e85] [cursor=pointer]:
+              - /url: /collections/best-sellers
+              - text: Best Sellers
+              - img [ref=e87]
+        - listitem [ref=e88]:
+          - heading "Bestsellers" [level=3] [ref=e97]:
+            - link "Bestsellers" [ref=e98] [cursor=pointer]:
+              - /url: /collections/bestsellers
+              - text: Bestsellers
+              - img [ref=e100]
+        - listitem [ref=e101]:
+          - heading "Bestsellers Collection" [level=3] [ref=e110]:
+            - link "Bestsellers Collection" [ref=e111] [cursor=pointer]:
+              - /url: /collections/bestsellers-collection
+              - text: Bestsellers Collection
+              - img [ref=e113]
+        - listitem [ref=e114]:
+          - heading "Bloating & Gas" [level=3] [ref=e123]:
+            - link "Bloating & Gas" [ref=e124] [cursor=pointer]:
+              - /url: /collections/bloating-gas
+              - text: Bloating & Gas
+              - img [ref=e126]
+        - listitem [ref=e127]:
+          - heading "Bowel movement" [level=3] [ref=e136]:
+            - link "Bowel movement" [ref=e137] [cursor=pointer]:
+              - /url: /collections/bowel-movement
+              - text: Bowel movement
+              - img [ref=e139]
+        - listitem [ref=e140]:
+          - heading "Cart Recomendation" [level=3] [ref=e149]:
+            - link "Cart Recomendation" [ref=e150] [cursor=pointer]:
+              - /url: /collections/cart-recomendation
+              - text: Cart Recomendation
+              - img [ref=e152]
+        - listitem [ref=e153]:
+          - heading "collection" [level=3] [ref=e159]:
+            - link "collection" [ref=e160] [cursor=pointer]:
+              - /url: /collections/collection
+              - text: collection
+              - img [ref=e162]
+        - listitem [ref=e163]:
+          - heading "Combos" [level=3] [ref=e172]:
+            - link "Combos" [ref=e173] [cursor=pointer]:
+              - /url: /collections/combos
+              - text: Combos
+              - img [ref=e175]
+        - listitem [ref=e176]:
+          - heading "Constipation" [level=3] [ref=e185]:
+            - link "Constipation" [ref=e186] [cursor=pointer]:
+              - /url: /collections/constipation
+              - text: Constipation
+              - img [ref=e188]
+        - listitem [ref=e189]:
+          - heading "Core Health" [level=3] [ref=e198]:
+            - link "Core Health" [ref=e199] [cursor=pointer]:
+              - /url: /collections/core-health
+              - text: Core Health
+              - img [ref=e201]
+        - listitem [ref=e202]:
+          - heading "Daily Probiotics" [level=3] [ref=e211]:
+            - link "Daily Probiotics" [ref=e212] [cursor=pointer]:
+              - /url: /collections/daily-probiotics
+              - text: Daily Probiotics
+              - img [ref=e214]
+        - listitem [ref=e215]:
+          - heading "Diabetes Management" [level=3] [ref=e224]:
+            - link "Diabetes Management" [ref=e225] [cursor=pointer]:
+              - /url: /collections/diabetes-management
+              - text: Diabetes Management
+              - img [ref=e227]
+        - listitem [ref=e228]:
+          - heading "Diarrhea Support" [level=3] [ref=e234]:
+            - link "Diarrhea Support" [ref=e235] [cursor=pointer]:
+              - /url: /collections/diarrhea-support
+              - text: Diarrhea Support
+              - img [ref=e237]
+        - listitem [ref=e238]:
+          - heading "Digestive Fiber's" [level=3] [ref=e247]:
+            - link "Digestive Fiber's" [ref=e248] [cursor=pointer]:
+              - /url: /collections/digestive-fibers
+              - text: Digestive Fiber's
+              - img [ref=e250]
+        - listitem [ref=e251]:
+          - heading "Digestive Health" [level=3] [ref=e260]:
+            - link "Digestive Health" [ref=e261] [cursor=pointer]:
+              - /url: /collections/digestive-health
+              - text: Digestive Health
+              - img [ref=e263]
+        - listitem [ref=e264]:
+          - heading "Ferments" [level=3] [ref=e273]:
+            - link "Ferments" [ref=e274] [cursor=pointer]:
+              - /url: /collections/ferments
+              - text: Ferments
+              - img [ref=e276]
+        - listitem [ref=e277]:
+          - heading "IBS" [level=3] [ref=e286]:
+            - link "IBS" [ref=e287] [cursor=pointer]:
+              - /url: /collections/ibs
+              - text: IBS
+              - img [ref=e289]
+        - listitem [ref=e290]:
+          - heading "Immunity" [level=3] [ref=e299]:
+            - link "Immunity" [ref=e300] [cursor=pointer]:
+              - /url: /collections/immunity
+              - text: Immunity
+              - img [ref=e302]
+        - listitem [ref=e303]:
+          - heading "Kid's Health" [level=3] [ref=e312]:
+            - link "Kid's Health" [ref=e313] [cursor=pointer]:
+              - /url: /collections/kids-health
+              - text: Kid's Health
+              - img [ref=e315]
+        - listitem [ref=e316]:
+          - heading "Map My Gut" [level=3] [ref=e325]:
+            - link "Map My Gut" [ref=e326] [cursor=pointer]:
+              - /url: /collections/map-my-gut
+              - text: Map My Gut
+              - img [ref=e328]
+        - listitem [ref=e329]:
+          - heading "Mints" [level=3] [ref=e335]:
+            - link "Mints" [ref=e336] [cursor=pointer]:
+              - /url: /collections/mints
+              - text: Mints
+              - img [ref=e338]
+        - listitem [ref=e339]:
+          - heading "New Arrivals" [level=3] [ref=e348]:
+            - link "New Arrivals" [ref=e349] [cursor=pointer]:
+              - /url: /collections/new-arrivals
+              - text: New Arrivals
+              - img [ref=e351]
+        - listitem [ref=e352]:
+          - heading "PCOS" [level=3] [ref=e361]:
+            - link "PCOS" [ref=e362] [cursor=pointer]:
+              - /url: /collections/pcos
+              - text: PCOS
+              - img [ref=e364]
+        - listitem [ref=e365]:
+          - heading "Prebiotic Fiber Bars" [level=3] [ref=e374]:
+            - link "Prebiotic Fiber Bars" [ref=e375] [cursor=pointer]:
+              - /url: /collections/prebiotic-fiber-bars
+              - text: Prebiotic Fiber Bars
+              - img [ref=e377]
+        - listitem [ref=e378]:
+          - heading "Prebiotics" [level=3] [ref=e387]:
+            - link "Prebiotics" [ref=e388] [cursor=pointer]:
+              - /url: /collections/prebiotics
+              - text: Prebiotics
+              - img [ref=e390]
+        - listitem [ref=e391]:
+          - heading "Reproductive health" [level=3] [ref=e400]:
+            - link "Reproductive health" [ref=e401] [cursor=pointer]:
+              - /url: /collections/reproductive-health
+              - text: Reproductive health
+              - img [ref=e403]
+        - listitem [ref=e404]:
+          - heading "Skin" [level=3] [ref=e413]:
+            - link "Skin" [ref=e414] [cursor=pointer]:
+              - /url: /collections/skin
+              - text: Skin
+              - img [ref=e416]
+        - listitem [ref=e417]:
+          - heading "Sleep" [level=3] [ref=e426]:
+            - link "Sleep" [ref=e427] [cursor=pointer]:
+              - /url: /collections/sleep
+              - text: Sleep
+              - img [ref=e429]
+        - listitem [ref=e430]:
+          - heading "Squat BUDDY" [level=3] [ref=e439]:
+            - link "Squat BUDDY" [ref=e440] [cursor=pointer]:
+              - /url: /collections/squat-buddy
+              - text: Squat BUDDY
+              - img [ref=e442]
+      - navigation "Pagination" [ref=e444]:
+        - list [ref=e445]:
+          - listitem [ref=e446]:
+            - link "Page 1" [disabled] [ref=e447]: "1"
+          - listitem [ref=e448]:
+            - link "Page 2" [ref=e449] [cursor=pointer]:
+              - /url: /products?page=2
+              - text: "2"
+          - listitem [ref=e450]:
+            - link "Next page" [ref=e451] [cursor=pointer]:
+              - /url: /products?page=2
+              - img [ref=e452]
+  - contentinfo [ref=e454]:
+    - generic [ref=e455]:
+      - generic [ref=e457]:
+        - heading "Get gut friendly advice & tips straight into your inbox!" [level=5] [ref=e458]
+        - paragraph [ref=e459]: We only share no nonsense, expert-recommended & science-backed info that'll help you transform your health. Sign up now.
+        - generic [ref=e462]:
+          - textbox "Email" [ref=e463]
+          - generic: Email
+          - button "Subscribe" [ref=e464] [cursor=pointer]:
+            - img [ref=e465]
+      - generic [ref=e466]:
+        - list [ref=e468]:
+          - listitem [ref=e469]:
+            - link "Shop" [ref=e470] [cursor=pointer]:
+              - /url: /collections/all
+          - listitem [ref=e471]:
+            - link "Refer & Win" [ref=e472] [cursor=pointer]:
+              - /url: https://thegoodbug.com/pages/999-referral-page
+          - listitem [ref=e473]:
+            - link "Science" [ref=e474] [cursor=pointer]:
+              - /url: /pages/science
+          - listitem [ref=e475]:
+            - link "Gut Academy" [ref=e476] [cursor=pointer]:
+              - /url: /blogs/news
+          - listitem [ref=e477]:
+            - link "Contact" [ref=e478] [cursor=pointer]:
+              - /url: /pages/contact-us
+          - listitem [ref=e479]:
+            - link "Meet Our Expert Team" [ref=e480] [cursor=pointer]:
+              - /url: https://thegoodbug.com/pages/our-experts
+          - listitem [ref=e481]:
+            - link "Track order" [ref=e482] [cursor=pointer]:
+              - /url: https://thegoodbug.clickpost.in/
+          - listitem [ref=e483]:
+            - link "Gut Reset Clinic" [ref=e484] [cursor=pointer]:
+              - /url: https://gutresetclinic.thegoodbug.com/
+        - generic [ref=e485]:
+          - heading "Ranges" [level=5] [ref=e486]
+          - list [ref=e487]:
+            - listitem [ref=e488]:
+              - link "Daily Probiotics" [ref=e489] [cursor=pointer]:
+                - /url: https://thegoodbug.com/collections/collection#collection_digestive
+            - listitem [ref=e490]:
+              - link "Prebiotic Fibers" [ref=e491] [cursor=pointer]:
+                - /url: https://thegoodbug.com/collections/prebiotics
+            - listitem [ref=e492]:
+              - link "Super Bundles" [ref=e493] [cursor=pointer]:
+                - /url: https://thegoodbug.com/collections/super-bundle
+            - listitem [ref=e494]:
+              - link "Squat Buddy" [ref=e495] [cursor=pointer]:
+                - /url: https://thegoodbug.com/products/squat-buddy
+            - listitem [ref=e496]:
+              - link "Detox Shots" [ref=e497] [cursor=pointer]:
+                - /url: https://thegoodbug.com/products/gut-cleanse-gut-detox-shots
+            - listitem [ref=e498]:
+              - link "Ferments" [ref=e499] [cursor=pointer]:
+                - /url: https://thegoodbug.com/collections/ferments
+        - generic [ref=e500]:
+          - heading "Contact Us" [level=5] [ref=e501]
+          - list [ref=e502]:
+            - listitem [ref=e503]:
+              - link "tgb@seventurns.in" [ref=e504] [cursor=pointer]:
+                - /url: mailto:tgb@seventurns.in
+            - listitem [ref=e505]:
+              - link "8369744934" [ref=e506] [cursor=pointer]:
+                - /url: tel:8369744934
+    - generic [ref=e508]:
+      - img [ref=e510]
+      - list [ref=e512]:
+        - listitem [ref=e513]:
+          - link "Privacy Policy" [ref=e514] [cursor=pointer]:
+            - /url: /policies/privacy-policy
+        - listitem [ref=e515]:
+          - link "Terms of Service" [ref=e516] [cursor=pointer]:
+            - /url: /policies/terms-of-service
+        - listitem [ref=e517]:
+          - link "Return Policy" [ref=e518] [cursor=pointer]:
+            - /url: /policies/refund-policy
+        - listitem [ref=e519]:
+          - link "Shipping Policy" [ref=e520] [cursor=pointer]:
+            - /url: /policies/shipping-policy
+        - listitem [ref=e521]:
+          - link "About Us" [ref=e522] [cursor=pointer]:
+            - /url: /pages/about-us
+      - list [ref=e524]:
+        - listitem [ref=e525]:
+          - link "Facebook" [ref=e526] [cursor=pointer]:
+            - /url: https://www.facebook.com/profile.php?id=100084025119007&mibextid=LQQJ4d
+            - img [ref=e527]
+            - generic [ref=e531]: Facebook
+        - listitem [ref=e532]:
+          - link "Instagram" [ref=e533] [cursor=pointer]:
+            - /url: https://www.instagram.com/thegoodbug_/?igshid=YmMyMTA2M2Y%3D
+            - img [ref=e534]
+            - generic [ref=e536]: Instagram
+    - generic [ref=e541]:
+      - generic [ref=e542]:
+        - text: © 2026,
+        - link "thegoodbug" [ref=e543] [cursor=pointer]:
+          - /url: /
+      - text: All rights reserved CIN No U52609MH2021PTC406109

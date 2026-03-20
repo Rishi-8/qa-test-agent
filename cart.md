@@ -1,0 +1,319 @@
+- generic [active] [ref=e1]:
+  - img "icon"
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#MainContent"
+  - list [ref=e5]:
+    - generic [ref=e7]:
+      - listitem [ref=e8]: NEW LAUNCH
+      - listitem [ref=e9]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e10]: NEW LAUNCH
+      - listitem [ref=e11]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e12]: NEW LAUNCH
+      - listitem [ref=e13]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e14]: NEW LAUNCH
+      - listitem [ref=e15]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e16]: NEW LAUNCH
+      - listitem [ref=e17]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e18]: NEW LAUNCH
+      - listitem [ref=e19]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e20]: NEW LAUNCH
+      - listitem [ref=e21]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e22]: NEW LAUNCH
+      - listitem [ref=e23]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e24]: NEW LAUNCH
+      - listitem [ref=e25]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+  - banner [ref=e28]:
+    - group [ref=e30]:
+      - button "Menu" [ref=e31] [cursor=pointer]:
+        - img [ref=e33]
+    - link "thegoodbug" [ref=e37] [cursor=pointer]:
+      - /url: /
+      - img "thegoodbug" [ref=e38]
+    - generic [ref=e39]:
+      - group [ref=e41]:
+        - button "Search" [ref=e42] [cursor=pointer]:
+          - img [ref=e44]
+      - link "Log in" [ref=e46] [cursor=pointer]:
+        - /url: /account/login
+        - img [ref=e47]
+        - generic [ref=e50]: Log in
+      - button "Cart" [ref=e51] [cursor=pointer]:
+        - img [ref=e52]
+        - generic [ref=e54]: Cart
+  - main [ref=e55]:
+    - generic [ref=e58]:
+      - heading "Your cart is empty" [level=1] [ref=e59]
+      - link "Continue shopping" [ref=e60] [cursor=pointer]:
+        - /url: /collections/all
+      - heading "Have an account?" [level=2] [ref=e61]
+    - generic [ref=e64]:
+      - heading "Recommend Products" [level=2] [ref=e66]
+      - list "Slider" [ref=e68]:
+        - listitem [ref=e69]:
+          - link "Save":
+            - /url: /products/metabolically-lean-weight-management
+          - generic [ref=e70]:
+            - link "Save":
+              - /url: /products/metabolically-lean-weight-management
+            - generic [ref=e71]:
+              - link "Save":
+                - /url: /products/metabolically-lean-weight-management
+              - generic [ref=e72]:
+                - link "Save":
+                  - /url: /products/metabolically-lean-weight-management
+                  - img "Metabolically lean | Weight Management Support" [ref=e75] [cursor=pointer]
+                - generic [ref=e76]:
+                  - link "Save":
+                    - /url: /products/metabolically-lean-weight-management
+              - generic [ref=e78]:
+                - heading "Save" [level=3] [ref=e79]:
+                  - link "Save" [ref=e80] [cursor=pointer]:
+                    - /url: /products/metabolically-lean-weight-management
+                    - text: Metabolically lean | Weight Management Support
+                - generic [ref=e81]:
+                  - generic [ref=e83]:
+                    - generic [ref=e84] [cursor=pointer]: 15 Days
+                    - generic [ref=e85] [cursor=pointer]: Probiotics / 1 Month
+                    - generic [ref=e86] [cursor=pointer]: Probiotics / 3 Month
+                    - generic [ref=e87] [cursor=pointer]: 15 Days
+                    - generic [ref=e88] [cursor=pointer]: Probiotics + Fiber / 1 Month
+                    - generic [ref=e89] [cursor=pointer]: Probiotics + Fiber / 3 Month
+                  - generic [ref=e93]:
+                    - generic [ref=e94]: products.product.price.sale_price
+                    - generic [ref=e95]: ₹699
+                    - generic [ref=e96]: products.product.price.regular_price
+                    - generic [ref=e98]: ₹ 799
+                  - generic [ref=e99]: MRP (incl. of all taxes)
+                - generic [ref=e101]:
+                  - button "4.39 stars" [ref=e102]:
+                    - generic [ref=e103]: 
+                    - generic [ref=e104]: 
+                    - generic [ref=e105]: 
+                    - generic [ref=e106]: 
+                    - generic [ref=e107]: 
+                  - generic [ref=e108]: 4.4 (2872 reviews)
+        - listitem [ref=e109]:
+          - link "Save":
+            - /url: /products/gut-cleanse-gut-detox-shots
+          - generic [ref=e110]:
+            - link "Save":
+              - /url: /products/gut-cleanse-gut-detox-shots
+            - generic [ref=e111]:
+              - link "Save":
+                - /url: /products/gut-cleanse-gut-detox-shots
+              - generic [ref=e112]:
+                - link "Save":
+                  - /url: /products/gut-cleanse-gut-detox-shots
+                  - img "Gut Cleanse | 14 Prebiotic Colon Detox Shots" [ref=e115] [cursor=pointer]
+                - generic [ref=e116]:
+                  - link "Save":
+                    - /url: /products/gut-cleanse-gut-detox-shots
+              - generic [ref=e118]:
+                - heading "Save" [level=3] [ref=e119]:
+                  - link "Save" [ref=e120] [cursor=pointer]:
+                    - /url: /products/gut-cleanse-gut-detox-shots
+                    - text: Gut Cleanse | 14 Prebiotic Colon Detox Shots
+                - generic [ref=e121]:
+                  - generic [ref=e123]:
+                    - generic [ref=e124] [cursor=pointer]: 14 Day Detox Kit
+                    - generic [ref=e125] [cursor=pointer]: Detox Kit + Probiotics
+                  - generic [ref=e129]:
+                    - generic [ref=e130]: products.product.price.sale_price
+                    - generic [ref=e131]: ₹749
+                    - generic [ref=e132]: products.product.price.regular_price
+                    - generic [ref=e134]: ₹ 769
+                  - generic [ref=e135]: MRP (incl. of all taxes)
+                - generic [ref=e137]:
+                  - button "4.75 stars" [ref=e138]:
+                    - generic [ref=e139]: 
+                    - generic [ref=e140]: 
+                    - generic [ref=e141]: 
+                    - generic [ref=e142]: 
+                    - generic [ref=e143]: 
+                  - generic [ref=e144]: 4.8 (1434 reviews)
+        - listitem [ref=e145]:
+          - link "Save":
+            - /url: /products/healthy-gut-balance
+          - generic [ref=e146]:
+            - link "Save":
+              - /url: /products/healthy-gut-balance
+            - generic [ref=e147]:
+              - link "Save":
+                - /url: /products/healthy-gut-balance
+              - generic [ref=e148]:
+                - link "Save":
+                  - /url: /products/healthy-gut-balance
+                  - img "Gut Balance | Improves Gut Health" [ref=e151] [cursor=pointer]
+                - generic [ref=e152]:
+                  - link "Save":
+                    - /url: /products/healthy-gut-balance
+              - generic [ref=e154]:
+                - heading "Save" [level=3] [ref=e155]:
+                  - link "Save" [ref=e156] [cursor=pointer]:
+                    - /url: /products/healthy-gut-balance
+                    - text: Gut Balance | Improves Gut Health
+                - generic [ref=e157]:
+                  - generic [ref=e159]:
+                    - generic [ref=e160] [cursor=pointer]: 15 Days
+                    - generic [ref=e161] [cursor=pointer]: 1 Month
+                    - generic [ref=e162] [cursor=pointer]: 2 Month
+                    - generic [ref=e163] [cursor=pointer]: 3 Month
+                  - generic [ref=e167]:
+                    - generic [ref=e168]: products.product.price.sale_price
+                    - generic [ref=e169]: ₹649
+                    - generic [ref=e170]: products.product.price.regular_price
+                    - generic [ref=e172]: ₹ 679
+                  - generic [ref=e173]: MRP (incl. of all taxes)
+                - generic [ref=e175]:
+                  - button "4.56 stars" [ref=e176]:
+                    - generic [ref=e177]: 
+                    - generic [ref=e178]: 
+                    - generic [ref=e179]: 
+                    - generic [ref=e180]: 
+                    - generic [ref=e181]: 
+                  - generic [ref=e182]: 4.6 (59 reviews)
+        - listitem [ref=e183]:
+          - link "Save":
+            - /url: /products/bye-bye-bloat
+          - generic [ref=e184]:
+            - link "Save":
+              - /url: /products/bye-bye-bloat
+            - generic [ref=e185]:
+              - link "Save":
+                - /url: /products/bye-bye-bloat
+              - generic [ref=e186]:
+                - link "Save":
+                  - /url: /products/bye-bye-bloat
+                  - img "Bye Bye Bloat | Soothes Bloating" [ref=e189] [cursor=pointer]
+                - generic [ref=e190]:
+                  - link "Save":
+                    - /url: /products/bye-bye-bloat
+              - generic [ref=e192]:
+                - heading "Save" [level=3] [ref=e193]:
+                  - link "Save" [ref=e194] [cursor=pointer]:
+                    - /url: /products/bye-bye-bloat
+                    - text: Bye Bye Bloat | Soothes Bloating
+                - generic [ref=e195]:
+                  - generic [ref=e197]:
+                    - generic [ref=e198] [cursor=pointer]: 15 Days
+                    - generic [ref=e199] [cursor=pointer]: 1 Month
+                    - generic [ref=e200] [cursor=pointer]: 2 Month
+                    - generic [ref=e201] [cursor=pointer]: 3 Month
+                  - generic [ref=e205]:
+                    - generic [ref=e206]: products.product.price.sale_price
+                    - generic [ref=e207]: ₹649
+                    - generic [ref=e208]: products.product.price.regular_price
+                    - generic [ref=e210]: ₹ 679
+                  - generic [ref=e211]: MRP (incl. of all taxes)
+                - generic [ref=e213]:
+                  - button "4.82 stars" [ref=e214]:
+                    - generic [ref=e215]: 
+                    - generic [ref=e216]: 
+                    - generic [ref=e217]: 
+                    - generic [ref=e218]: 
+                    - generic [ref=e219]: 
+                  - generic [ref=e220]: 4.8 (141 reviews)
+      - link "View all products in the Bestsellers collection" [ref=e222] [cursor=pointer]:
+        - /url: /collections/bestsellers
+        - text: View all
+  - contentinfo [ref=e224]:
+    - generic [ref=e225]:
+      - generic [ref=e227]:
+        - heading "Get gut friendly advice & tips straight into your inbox!" [level=5] [ref=e228]
+        - paragraph [ref=e229]: We only share no nonsense, expert-recommended & science-backed info that'll help you transform your health. Sign up now.
+        - generic [ref=e232]:
+          - textbox "Email" [ref=e233]
+          - generic: Email
+          - button "Subscribe" [ref=e234] [cursor=pointer]:
+            - img [ref=e235]
+      - generic [ref=e236]:
+        - list [ref=e238]:
+          - listitem [ref=e239]:
+            - link "Shop" [ref=e240] [cursor=pointer]:
+              - /url: /collections/all
+          - listitem [ref=e241]:
+            - link "Refer & Win" [ref=e242] [cursor=pointer]:
+              - /url: https://thegoodbug.com/pages/999-referral-page
+          - listitem [ref=e243]:
+            - link "Science" [ref=e244] [cursor=pointer]:
+              - /url: /pages/science
+          - listitem [ref=e245]:
+            - link "Gut Academy" [ref=e246] [cursor=pointer]:
+              - /url: /blogs/news
+          - listitem [ref=e247]:
+            - link "Contact" [ref=e248] [cursor=pointer]:
+              - /url: /pages/contact-us
+          - listitem [ref=e249]:
+            - link "Meet Our Expert Team" [ref=e250] [cursor=pointer]:
+              - /url: https://thegoodbug.com/pages/our-experts
+          - listitem [ref=e251]:
+            - link "Track order" [ref=e252] [cursor=pointer]:
+              - /url: https://thegoodbug.clickpost.in/
+          - listitem [ref=e253]:
+            - link "Gut Reset Clinic" [ref=e254] [cursor=pointer]:
+              - /url: https://gutresetclinic.thegoodbug.com/
+        - generic [ref=e255]:
+          - heading "Ranges" [level=5] [ref=e256]
+          - list [ref=e257]:
+            - listitem [ref=e258]:
+              - link "Daily Probiotics" [ref=e259] [cursor=pointer]:
+                - /url: https://thegoodbug.com/collections/collection#collection_digestive
+            - listitem [ref=e260]:
+              - link "Prebiotic Fibers" [ref=e261] [cursor=pointer]:
+                - /url: https://thegoodbug.com/collections/prebiotics
+            - listitem [ref=e262]:
+              - link "Super Bundles" [ref=e263] [cursor=pointer]:
+                - /url: https://thegoodbug.com/collections/super-bundle
+            - listitem [ref=e264]:
+              - link "Squat Buddy" [ref=e265] [cursor=pointer]:
+                - /url: https://thegoodbug.com/products/squat-buddy
+            - listitem [ref=e266]:
+              - link "Detox Shots" [ref=e267] [cursor=pointer]:
+                - /url: https://thegoodbug.com/products/gut-cleanse-gut-detox-shots
+            - listitem [ref=e268]:
+              - link "Ferments" [ref=e269] [cursor=pointer]:
+                - /url: https://thegoodbug.com/collections/ferments
+        - generic [ref=e270]:
+          - heading "Contact Us" [level=5] [ref=e271]
+          - list [ref=e272]:
+            - listitem [ref=e273]:
+              - link "tgb@seventurns.in" [ref=e274] [cursor=pointer]:
+                - /url: mailto:tgb@seventurns.in
+            - listitem [ref=e275]:
+              - link "8369744934" [ref=e276] [cursor=pointer]:
+                - /url: tel:8369744934
+    - generic [ref=e278]:
+      - img [ref=e280]
+      - list [ref=e282]:
+        - listitem [ref=e283]:
+          - link "Privacy Policy" [ref=e284] [cursor=pointer]:
+            - /url: /policies/privacy-policy
+        - listitem [ref=e285]:
+          - link "Terms of Service" [ref=e286] [cursor=pointer]:
+            - /url: /policies/terms-of-service
+        - listitem [ref=e287]:
+          - link "Return Policy" [ref=e288] [cursor=pointer]:
+            - /url: /policies/refund-policy
+        - listitem [ref=e289]:
+          - link "Shipping Policy" [ref=e290] [cursor=pointer]:
+            - /url: /policies/shipping-policy
+        - listitem [ref=e291]:
+          - link "About Us" [ref=e292] [cursor=pointer]:
+            - /url: /pages/about-us
+      - list [ref=e294]:
+        - listitem [ref=e295]:
+          - link "Facebook" [ref=e296] [cursor=pointer]:
+            - /url: https://www.facebook.com/profile.php?id=100084025119007&mibextid=LQQJ4d
+            - img [ref=e297]
+            - generic [ref=e301]: Facebook
+        - listitem [ref=e302]:
+          - link "Instagram" [ref=e303] [cursor=pointer]:
+            - /url: https://www.instagram.com/thegoodbug_/?igshid=YmMyMTA2M2Y%3D
+            - img [ref=e304]
+            - generic [ref=e306]: Instagram
+    - generic [ref=e311]:
+      - generic [ref=e312]:
+        - text: © 2026,
+        - link "thegoodbug" [ref=e313] [cursor=pointer]:
+          - /url: /
+      - text: All rights reserved CIN No U52609MH2021PTC406109

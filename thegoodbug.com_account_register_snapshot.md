@@ -1,0 +1,165 @@
+- generic [active] [ref=e1]:
+  - img "icon"
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#MainContent"
+  - list [ref=e5]:
+    - generic [ref=e7]:
+      - listitem [ref=e8]: NEW LAUNCH
+      - listitem [ref=e9]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e10]: NEW LAUNCH
+      - listitem [ref=e11]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e12]: NEW LAUNCH
+      - listitem [ref=e13]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e14]: NEW LAUNCH
+      - listitem [ref=e15]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e16]: NEW LAUNCH
+      - listitem [ref=e17]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e18]: NEW LAUNCH
+      - listitem [ref=e19]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e20]: NEW LAUNCH
+      - listitem [ref=e21]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e22]: NEW LAUNCH
+      - listitem [ref=e23]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e24]: NEW LAUNCH
+      - listitem [ref=e25]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+  - banner [ref=e28]:
+    - group [ref=e30]:
+      - button "Menu" [ref=e31] [cursor=pointer]:
+        - img [ref=e33]
+    - link "thegoodbug" [ref=e37] [cursor=pointer]:
+      - /url: /
+      - img "thegoodbug" [ref=e38]
+    - generic [ref=e39]:
+      - group [ref=e41]:
+        - button "Search" [ref=e42] [cursor=pointer]:
+          - img [ref=e44]
+      - link "Log in" [ref=e46] [cursor=pointer]:
+        - /url: /account/login
+        - img [ref=e47]
+        - generic [ref=e50]: Log in
+      - button "Cart" [ref=e51] [cursor=pointer]:
+        - img [ref=e52]
+        - generic [ref=e54]: Cart
+  - main [ref=e55]:
+    - generic [ref=e57]:
+      - heading "Create account" [level=1] [ref=e58]
+      - generic [ref=e59]:
+        - generic [ref=e60]:
+          - textbox "First name" [ref=e61]
+          - generic: First name
+        - generic [ref=e62]:
+          - textbox "Last name" [ref=e63]
+          - generic: Last name
+        - generic [ref=e64]:
+          - textbox "Phone Number" [ref=e65]
+          - generic: Phone Number
+        - generic [ref=e66]:
+          - textbox "Email" [ref=e67]
+          - generic: Email
+        - generic [ref=e68]:
+          - textbox "Password" [ref=e69]
+          - generic: Password
+        - button "Create" [ref=e70] [cursor=pointer]
+        - link "Manage subscriptions" [ref=e72] [cursor=pointer]:
+          - /url: https://api.recurpay.com/api/account/v3/login?platform=shopify&shop=thegoodbug.myshopify.com
+  - contentinfo [ref=e74]:
+    - generic [ref=e75]:
+      - generic [ref=e77]:
+        - heading "Get gut friendly advice & tips straight into your inbox!" [level=5] [ref=e78]
+        - paragraph [ref=e79]: We only share no nonsense, expert-recommended & science-backed info that'll help you transform your health. Sign up now.
+        - generic [ref=e82]:
+          - textbox "Email" [ref=e83]
+          - generic: Email
+          - button "Subscribe" [ref=e84] [cursor=pointer]:
+            - img [ref=e85]
+      - generic [ref=e86]:
+        - list [ref=e88]:
+          - listitem [ref=e89]:
+            - link "Shop" [ref=e90] [cursor=pointer]:
+              - /url: /collections/all
+          - listitem [ref=e91]:
+            - link "Refer & Win" [ref=e92] [cursor=pointer]:
+              - /url: https://thegoodbug.com/pages/999-referral-page
+          - listitem [ref=e93]:
+            - link "Science" [ref=e94] [cursor=pointer]:
+              - /url: /pages/science
+          - listitem [ref=e95]:
+            - link "Gut Academy" [ref=e96] [cursor=pointer]:
+              - /url: /blogs/news
+          - listitem [ref=e97]:
+            - link "Contact" [ref=e98] [cursor=pointer]:
+              - /url: /pages/contact-us
+          - listitem [ref=e99]:
+            - link "Meet Our Expert Team" [ref=e100] [cursor=pointer]:
+              - /url: https://thegoodbug.com/pages/our-experts
+          - listitem [ref=e101]:
+            - link "Track order" [ref=e102] [cursor=pointer]:
+              - /url: https://thegoodbug.clickpost.in/
+          - listitem [ref=e103]:
+            - link "Gut Reset Clinic" [ref=e104] [cursor=pointer]:
+              - /url: https://gutresetclinic.thegoodbug.com/
+        - generic [ref=e105]:
+          - heading "Ranges" [level=5] [ref=e106]
+          - list [ref=e107]:
+            - listitem [ref=e108]:
+              - link "Daily Probiotics" [ref=e109] [cursor=pointer]:
+                - /url: https://thegoodbug.com/collections/collection#collection_digestive
+            - listitem [ref=e110]:
+              - link "Prebiotic Fibers" [ref=e111] [cursor=pointer]:
+                - /url: https://thegoodbug.com/collections/prebiotics
+            - listitem [ref=e112]:
+              - link "Super Bundles" [ref=e113] [cursor=pointer]:
+                - /url: https://thegoodbug.com/collections/super-bundle
+            - listitem [ref=e114]:
+              - link "Squat Buddy" [ref=e115] [cursor=pointer]:
+                - /url: https://thegoodbug.com/products/squat-buddy
+            - listitem [ref=e116]:
+              - link "Detox Shots" [ref=e117] [cursor=pointer]:
+                - /url: https://thegoodbug.com/products/gut-cleanse-gut-detox-shots
+            - listitem [ref=e118]:
+              - link "Ferments" [ref=e119] [cursor=pointer]:
+                - /url: https://thegoodbug.com/collections/ferments
+        - generic [ref=e120]:
+          - heading "Contact Us" [level=5] [ref=e121]
+          - list [ref=e122]:
+            - listitem [ref=e123]:
+              - link "tgb@seventurns.in" [ref=e124] [cursor=pointer]:
+                - /url: mailto:tgb@seventurns.in
+            - listitem [ref=e125]:
+              - link "8369744934" [ref=e126] [cursor=pointer]:
+                - /url: tel:8369744934
+    - generic [ref=e128]:
+      - img [ref=e130]
+      - list [ref=e132]:
+        - listitem [ref=e133]:
+          - link "Privacy Policy" [ref=e134] [cursor=pointer]:
+            - /url: /policies/privacy-policy
+        - listitem [ref=e135]:
+          - link "Terms of Service" [ref=e136] [cursor=pointer]:
+            - /url: /policies/terms-of-service
+        - listitem [ref=e137]:
+          - link "Return Policy" [ref=e138] [cursor=pointer]:
+            - /url: /policies/refund-policy
+        - listitem [ref=e139]:
+          - link "Shipping Policy" [ref=e140] [cursor=pointer]:
+            - /url: /policies/shipping-policy
+        - listitem [ref=e141]:
+          - link "About Us" [ref=e142] [cursor=pointer]:
+            - /url: /pages/about-us
+      - list [ref=e144]:
+        - listitem [ref=e145]:
+          - link "Facebook" [ref=e146] [cursor=pointer]:
+            - /url: https://www.facebook.com/profile.php?id=100084025119007&mibextid=LQQJ4d
+            - img [ref=e147]
+            - generic [ref=e151]: Facebook
+        - listitem [ref=e152]:
+          - link "Instagram" [ref=e153] [cursor=pointer]:
+            - /url: https://www.instagram.com/thegoodbug_/?igshid=YmMyMTA2M2Y%3D
+            - img [ref=e154]
+            - generic [ref=e156]: Instagram
+    - generic [ref=e161]:
+      - generic [ref=e162]:
+        - text: © 2026,
+        - link "thegoodbug" [ref=e163] [cursor=pointer]:
+          - /url: /
+      - text: All rights reserved CIN No U52609MH2021PTC406109

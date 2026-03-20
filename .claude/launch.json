@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "qa-agent",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": ["run", "python", "main.py"],
+      "port": 0
+    },
+    {
+      "name": "qa-agent-visible",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": ["run", "python", "main.py", "--no-headless"],
+      "port": 0
+    }
+  ]
+}

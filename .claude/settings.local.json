@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show browser-use)",
+      "Bash(pip3 show browser-use)",
+      "Bash(python3 -c \"import browser_use; print\\(browser_use.__file__\\)\")",
+      "WebFetch(domain:docs.browser-use.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:github.com)",
+      "Bash(pip3 list)",
+      "Bash(uv --version)",
+      "Bash(uv run python -c \"import browser_use; print\\(browser_use.__file__\\)\")",
+      "Bash(uv sync)"
+    ]
+  }
+}

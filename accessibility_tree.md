@@ -1,0 +1,1281 @@
+- generic [active] [ref=e1]:
+  - img "icon"
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#MainContent"
+  - list [ref=e5]:
+    - generic [ref=e7]:
+      - listitem [ref=e8]: NEW LAUNCH
+      - listitem [ref=e9]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e10]: NEW LAUNCH
+      - listitem [ref=e11]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e12]: NEW LAUNCH
+      - listitem [ref=e13]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e14]: NEW LAUNCH
+      - listitem [ref=e15]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e16]: NEW LAUNCH
+      - listitem [ref=e17]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e18]: NEW LAUNCH
+      - listitem [ref=e19]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e20]: NEW LAUNCH
+      - listitem [ref=e21]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e22]: NEW LAUNCH
+      - listitem [ref=e23]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+      - listitem [ref=e24]: NEW LAUNCH
+      - listitem [ref=e25]: INDIA'S FIRST DIGESTIVE MINTS WITH ENZYMES
+  - banner [ref=e28]:
+    - group [ref=e30]:
+      - button "Menu" [ref=e31] [cursor=pointer]:
+        - img [ref=e33]
+    - heading "The Good Bug Probiotics thegoodbug" [level=1] [ref=e37]:
+      - text: The Good Bug Probiotics
+      - link "thegoodbug" [ref=e38] [cursor=pointer]:
+        - /url: /
+        - img "thegoodbug" [ref=e39]
+    - generic [ref=e40]:
+      - group [ref=e42]:
+        - button "Search" [ref=e43] [cursor=pointer]:
+          - img [ref=e45]
+      - link "Log in" [ref=e47] [cursor=pointer]:
+        - /url: /account/login
+        - img [ref=e48]
+        - generic [ref=e51]: Log in
+      - button "Cart" [ref=e52] [cursor=pointer]:
+        - img [ref=e53]
+        - generic [ref=e55]: Cart
+  - main [ref=e56]:
+    - region "Slideshow about our brand" [ref=e58]:
+      - generic [ref=e61]:
+        - button "Load slide 1 of 6" [ref=e62] [cursor=pointer]
+        - button "Load slide 2 of 6" [ref=e64] [cursor=pointer]
+        - button "Load slide 3 of 6" [ref=e66] [cursor=pointer]
+        - button "Load slide 4 of 6" [ref=e68] [cursor=pointer]
+        - button "Load slide 5 of 6" [ref=e70] [cursor=pointer]
+        - button "Load slide 6 of 6" [ref=e72] [cursor=pointer]
+      - generic [ref=e74]:
+        - group [ref=e1373]:
+          - link [ref=e77] [cursor=pointer]:
+            - /url: /products/acv-effervescent
+            - img [ref=e78]
+        - group "2 of 6" [ref=e1374]:
+          - link [ref=e81] [cursor=pointer]:
+            - /url: /products/post-meal-digestive-mint
+            - img [ref=e82]
+        - group [ref=e1365]:
+          - link [ref=e85] [cursor=pointer]:
+            - /url: /products/gluta-glow-effervescent
+            - img [ref=e86]
+        - group [ref=e1367]:
+          - link [ref=e89] [cursor=pointer]:
+            - /url: /products/post-meal-digestive-mint
+            - img [ref=e90]
+        - group [ref=e1369]:
+          - link [ref=e93] [cursor=pointer]:
+            - /url: https://thegoodbug.com/products/metabolically-lean-weight-management
+            - img [ref=e94]
+        - group [ref=e1372]:
+          - link [ref=e97] [cursor=pointer]:
+            - /url: https://thegoodbug.com/products/gut-cleanse-gut-detox-shots
+            - img [ref=e98]
+    - generic [ref=e107]:
+      - generic [ref=e116] [cursor=pointer]:
+        - img [ref=e118]
+        - generic [ref=e119]:
+          - paragraph [ref=e120]: Gut Cleanse | 14 Prebiotic Colon Detox Shots
+          - generic [ref=e121]:
+            - paragraph [ref=e122]: ₹749
+            - paragraph [ref=e123]: ₹769
+      - generic [ref=e132] [cursor=pointer]:
+        - img [ref=e134]
+        - generic [ref=e135]:
+          - paragraph [ref=e136]: Gut Cleanse | 14 Prebiotic Colon Detox Shots
+          - generic [ref=e137]:
+            - paragraph [ref=e138]: ₹749
+            - paragraph [ref=e139]: ₹769
+      - generic [ref=e148] [cursor=pointer]:
+        - img [ref=e150]
+        - generic [ref=e151]:
+          - paragraph [ref=e152]: Bye Bye Bloat | Soothes Bloating
+          - generic [ref=e153]:
+            - paragraph [ref=e154]: ₹649
+            - paragraph [ref=e155]: ₹679
+    - generic [ref=e163]:
+      - heading "Our Best Sellers" [level=2] [ref=e165]
+      - generic [ref=e166]:
+        - list "Slider" [ref=e167]:
+          - listitem [ref=e168]:
+            - link "Save":
+              - /url: /products/metabolically-lean-weight-management
+            - generic [ref=e169]:
+              - link "Save":
+                - /url: /products/metabolically-lean-weight-management
+              - generic [ref=e170]:
+                - link "Save":
+                  - /url: /products/metabolically-lean-weight-management
+                - generic [ref=e171]:
+                  - link "Save":
+                    - /url: /products/metabolically-lean-weight-management
+                    - img "Metabolically lean | Weight Management Support" [ref=e174] [cursor=pointer]
+                  - generic [ref=e175]:
+                    - link "Save":
+                      - /url: /products/metabolically-lean-weight-management
+                - generic [ref=e177]:
+                  - heading "Save" [level=3] [ref=e178]:
+                    - link "Save" [ref=e179] [cursor=pointer]:
+                      - /url: /products/metabolically-lean-weight-management
+                      - text: Metabolically lean | Weight Management Support
+                  - generic [ref=e180]:
+                    - generic [ref=e182]:
+                      - generic [ref=e183] [cursor=pointer]: 15 Days
+                      - generic [ref=e184] [cursor=pointer]: Probiotics / 1 Month
+                      - generic [ref=e185] [cursor=pointer]: Probiotics / 3 Month
+                      - generic [ref=e186] [cursor=pointer]: 15 Days
+                      - generic [ref=e187] [cursor=pointer]: Probiotics + Fiber / 1 Month
+                      - generic [ref=e188] [cursor=pointer]: Probiotics + Fiber / 3 Month
+                    - generic [ref=e192]:
+                      - generic [ref=e193]: products.product.price.sale_price
+                      - generic [ref=e194]: ₹699
+                      - generic [ref=e195]: products.product.price.regular_price
+                      - generic [ref=e197]: ₹ 799
+                    - generic [ref=e198]: MRP (incl. of all taxes)
+                  - generic [ref=e200]:
+                    - button "4.39 stars" [ref=e201]:
+                      - generic [ref=e202]: 
+                      - generic [ref=e203]: 
+                      - generic [ref=e204]: 
+                      - generic [ref=e205]: 
+                      - generic [ref=e206]: 
+                    - generic [ref=e207]: 4.4 (2872 reviews)
+                  - button "Add to cart Metabolically lean | Weight Management Support" [ref=e211] [cursor=pointer]:
+                    - generic [ref=e212]: Add to cart
+          - listitem [ref=e213]:
+            - link "Save":
+              - /url: /products/gut-cleanse-gut-detox-shots
+            - generic [ref=e214]:
+              - link "Save":
+                - /url: /products/gut-cleanse-gut-detox-shots
+              - generic [ref=e215]:
+                - link "Save":
+                  - /url: /products/gut-cleanse-gut-detox-shots
+                - generic [ref=e216]:
+                  - link "Save":
+                    - /url: /products/gut-cleanse-gut-detox-shots
+                    - img "Gut Cleanse | 14 Prebiotic Colon Detox Shots" [ref=e219] [cursor=pointer]
+                  - generic [ref=e220]:
+                    - link "Save":
+                      - /url: /products/gut-cleanse-gut-detox-shots
+                - generic [ref=e222]:
+                  - heading "Save" [level=3] [ref=e223]:
+                    - link "Save" [ref=e224] [cursor=pointer]:
+                      - /url: /products/gut-cleanse-gut-detox-shots
+                      - text: Gut Cleanse | 14 Prebiotic Colon Detox Shots
+                  - generic [ref=e225]:
+                    - generic [ref=e227]:
+                      - generic [ref=e228] [cursor=pointer]: 14 Day Detox Kit
+                      - generic [ref=e229] [cursor=pointer]: Detox Kit + Probiotics
+                    - generic [ref=e233]:
+                      - generic [ref=e234]: products.product.price.sale_price
+                      - generic [ref=e235]: ₹749
+                      - generic [ref=e236]: products.product.price.regular_price
+                      - generic [ref=e238]: ₹ 769
+                    - generic [ref=e239]: MRP (incl. of all taxes)
+                  - generic [ref=e241]:
+                    - button "4.75 stars" [ref=e242]:
+                      - generic [ref=e243]: 
+                      - generic [ref=e244]: 
+                      - generic [ref=e245]: 
+                      - generic [ref=e246]: 
+                      - generic [ref=e247]: 
+                    - generic [ref=e248]: 4.8 (1434 reviews)
+                  - button "Add to cart Gut Cleanse | 14 Prebiotic Colon Detox Shots" [ref=e252] [cursor=pointer]:
+                    - generic [ref=e253]: Add to cart
+          - listitem [ref=e254]:
+            - link "Save":
+              - /url: /products/healthy-gut-balance
+            - generic [ref=e255]:
+              - link "Save":
+                - /url: /products/healthy-gut-balance
+              - generic [ref=e256]:
+                - link "Save":
+                  - /url: /products/healthy-gut-balance
+                - generic [ref=e257]:
+                  - link "Save":
+                    - /url: /products/healthy-gut-balance
+                    - img "Gut Balance | Improves Gut Health" [ref=e260] [cursor=pointer]
+                  - generic [ref=e261]:
+                    - link "Save":
+                      - /url: /products/healthy-gut-balance
+                - generic [ref=e263]:
+                  - heading "Save" [level=3] [ref=e264]:
+                    - link "Save" [ref=e265] [cursor=pointer]:
+                      - /url: /products/healthy-gut-balance
+                      - text: Gut Balance | Improves Gut Health
+                  - generic [ref=e266]:
+                    - generic [ref=e268]:
+                      - generic [ref=e269] [cursor=pointer]: 15 Days
+                      - generic [ref=e270] [cursor=pointer]: 1 Month
+                      - generic [ref=e271] [cursor=pointer]: 2 Month
+                      - generic [ref=e272] [cursor=pointer]: 3 Month
+                    - generic [ref=e276]:
+                      - generic [ref=e277]: products.product.price.sale_price
+                      - generic [ref=e278]: ₹649
+                      - generic [ref=e279]: products.product.price.regular_price
+                      - generic [ref=e281]: ₹ 679
+                    - generic [ref=e282]: MRP (incl. of all taxes)
+                  - generic [ref=e284]:
+                    - button "4.56 stars" [ref=e285]:
+                      - generic [ref=e286]: 
+                      - generic [ref=e287]: 
+                      - generic [ref=e288]: 
+                      - generic [ref=e289]: 
+                      - generic [ref=e290]: 
+                    - generic [ref=e291]: 4.6 (59 reviews)
+                  - button "Add to cart Gut Balance | Improves Gut Health" [ref=e295] [cursor=pointer]:
+                    - generic [ref=e296]: Add to cart
+          - listitem [ref=e297]:
+            - link "Save":
+              - /url: /products/bye-bye-bloat
+            - generic [ref=e298]:
+              - link "Save":
+                - /url: /products/bye-bye-bloat
+              - generic [ref=e299]:
+                - link "Save":
+                  - /url: /products/bye-bye-bloat
+                - generic [ref=e300]:
+                  - link "Save":
+                    - /url: /products/bye-bye-bloat
+                    - img "Bye Bye Bloat | Soothes Bloating" [ref=e303] [cursor=pointer]
+                  - generic [ref=e304]:
+                    - link "Save":
+                      - /url: /products/bye-bye-bloat
+                - generic [ref=e306]:
+                  - heading "Save" [level=3] [ref=e307]:
+                    - link "Save" [ref=e308] [cursor=pointer]:
+                      - /url: /products/bye-bye-bloat
+                      - text: Bye Bye Bloat | Soothes Bloating
+                  - generic [ref=e309]:
+                    - generic [ref=e311]:
+                      - generic [ref=e312] [cursor=pointer]: 15 Days
+                      - generic [ref=e313] [cursor=pointer]: 1 Month
+                      - generic [ref=e314] [cursor=pointer]: 2 Month
+                      - generic [ref=e315] [cursor=pointer]: 3 Month
+                    - generic [ref=e319]:
+                      - generic [ref=e320]: products.product.price.sale_price
+                      - generic [ref=e321]: ₹649
+                      - generic [ref=e322]: products.product.price.regular_price
+                      - generic [ref=e324]: ₹ 679
+                    - generic [ref=e325]: MRP (incl. of all taxes)
+                  - generic [ref=e327]:
+                    - button "4.82 stars" [ref=e328]:
+                      - generic [ref=e329]: 
+                      - generic [ref=e330]: 
+                      - generic [ref=e331]: 
+                      - generic [ref=e332]: 
+                      - generic [ref=e333]: 
+                    - generic [ref=e334]: 4.8 (141 reviews)
+                  - button "Add to cart Bye Bye Bloat | Soothes Bloating" [ref=e338] [cursor=pointer]:
+                    - generic [ref=e339]: Add to cart
+        - generic:
+          - button "Slide left" [ref=e340] [cursor=pointer]:
+            - img [ref=e341]
+          - button "Slide right" [ref=e342] [cursor=pointer]:
+            - img [ref=e343]
+    - generic [ref=e345]:
+      - heading "Your Gut Microbiome Is At The Core Of Your Well Being." [level=2] [ref=e346]
+      - generic [ref=e347]:
+        - generic [ref=e348]:
+          - generic [ref=e349]:
+            - generic [ref=e350]: 90 %
+            - heading "Your Health" [level=4] [ref=e351]
+            - paragraph [ref=e352]: Up to 90% all disease can be traced back in someway to the gut and the health of the microbiome
+          - generic [ref=e353]:
+            - generic [ref=e354]: 80 %
+            - heading "Your Immunity" [level=4] [ref=e355]
+            - paragraph [ref=e356]:
+              - text: With 70-80% of immune cells being present
+              - text: in the gut, there is an intricate interplay
+              - text: between the intestinal microbiota and the
+              - text: local mucosal immune system
+        - generic [ref=e357]:
+          - generic [ref=e358]:
+            - generic [ref=e359]: 90 %
+            - heading "Your Metabolism" [level=4] [ref=e360]
+            - paragraph [ref=e361]:
+              - text: Gut Microbiome has a big impact on metabolism. An analysis of the
+              - text: bacteria in our gut can predict obesity with an accuracy of more than 90%.
+          - generic [ref=e362]:
+            - generic [ref=e363]: 80 %
+            - heading "Your Mood" [level=4] [ref=e364]
+            - paragraph [ref=e365]:
+              - text: Your gut produces about 95% of the
+              - text: happiness hormone- serotonin. It plays a
+              - text: vital role in the communication between
+              - text: your gut and brain.
+    - generic [ref=e368]:
+      - heading "Our New Arrivals" [level=2] [ref=e370]
+      - generic [ref=e371]:
+        - list "Slider" [ref=e372]:
+          - listitem [ref=e373]:
+            - link:
+              - /url: /products/post-meal-digestive-mint
+            - generic [ref=e374]:
+              - link:
+                - /url: /products/post-meal-digestive-mint
+              - generic [ref=e375]:
+                - link:
+                  - /url: /products/post-meal-digestive-mint
+                - generic [ref=e376]:
+                  - link:
+                    - /url: /products/post-meal-digestive-mint
+                    - img "Post Meal Digestive Mint" [ref=e379] [cursor=pointer]
+                  - generic [ref=e380]:
+                    - link:
+                      - /url: /products/post-meal-digestive-mint
+                - generic [ref=e382]:
+                  - heading [level=3] [ref=e383]:
+                    - link [ref=e384] [cursor=pointer]:
+                      - /url: /products/post-meal-digestive-mint
+                      - text: Post Meal Digestive Mint
+                  - generic [ref=e385]:
+                    - generic [ref=e387]:
+                      - generic [ref=e388] [cursor=pointer]: Peppermint
+                      - generic [ref=e389] [cursor=pointer]: Calcutta Paan
+                      - generic [ref=e390] [cursor=pointer]: Coffee
+                    - generic [ref=e394]:
+                      - generic [ref=e395]: products.product.price.regular_price
+                      - generic [ref=e396]: ₹ 299
+                    - generic [ref=e397]: MRP (incl. of all taxes)
+                  - generic [ref=e399]:
+                    - button "4.60 stars" [ref=e400]:
+                      - generic [ref=e401]: 
+                      - generic [ref=e402]: 
+                      - generic [ref=e403]: 
+                      - generic [ref=e404]: 
+                      - generic [ref=e405]: 
+                    - generic [ref=e406]: 4.6 (10 reviews)
+                  - button "Add to cart Post Meal Digestive Mint" [ref=e410] [cursor=pointer]:
+                    - generic [ref=e411]: Add to cart
+          - listitem [ref=e412]:
+            - link "Save":
+              - /url: /products/metabolically-lean-weight-management
+            - generic [ref=e413]:
+              - link "Save":
+                - /url: /products/metabolically-lean-weight-management
+              - generic [ref=e414]:
+                - link "Save":
+                  - /url: /products/metabolically-lean-weight-management
+                - generic [ref=e415]:
+                  - link "Save":
+                    - /url: /products/metabolically-lean-weight-management
+                    - img "Metabolically lean | Weight Management Support" [ref=e418] [cursor=pointer]
+                  - generic [ref=e419]:
+                    - link "Save":
+                      - /url: /products/metabolically-lean-weight-management
+                - generic [ref=e421]:
+                  - heading "Save" [level=3] [ref=e422]:
+                    - link "Save" [ref=e423] [cursor=pointer]:
+                      - /url: /products/metabolically-lean-weight-management
+                      - text: Metabolically lean | Weight Management Support
+                  - generic [ref=e424]:
+                    - generic [ref=e426]:
+                      - generic [ref=e427] [cursor=pointer]: 15 Days
+                      - generic [ref=e428] [cursor=pointer]: Probiotics / 1 Month
+                      - generic [ref=e429] [cursor=pointer]: Probiotics / 3 Month
+                      - generic [ref=e430] [cursor=pointer]: 15 Days
+                      - generic [ref=e431] [cursor=pointer]: Probiotics + Fiber / 1 Month
+                      - generic [ref=e432] [cursor=pointer]: Probiotics + Fiber / 3 Month
+                    - generic [ref=e436]:
+                      - generic [ref=e437]: products.product.price.sale_price
+                      - generic [ref=e438]: ₹699
+                      - generic [ref=e439]: products.product.price.regular_price
+                      - generic [ref=e441]: ₹ 799
+                    - generic [ref=e442]: MRP (incl. of all taxes)
+                  - generic [ref=e444]:
+                    - button "4.39 stars" [ref=e445]:
+                      - generic [ref=e446]: 
+                      - generic [ref=e447]: 
+                      - generic [ref=e448]: 
+                      - generic [ref=e449]: 
+                      - generic [ref=e450]: 
+                    - generic [ref=e451]: 4.4 (2872 reviews)
+                  - button "Add to cart Metabolically lean | Weight Management Support" [ref=e455] [cursor=pointer]:
+                    - generic [ref=e456]: Add to cart
+          - listitem [ref=e457]:
+            - link:
+              - /url: /products/acv-effervescent
+            - generic [ref=e458]:
+              - link:
+                - /url: /products/acv-effervescent
+              - generic [ref=e459]:
+                - link:
+                  - /url: /products/acv-effervescent
+                - generic [ref=e460]:
+                  - link:
+                    - /url: /products/acv-effervescent
+                    - img "ACV Effervescent" [ref=e463] [cursor=pointer]
+                  - generic [ref=e464]:
+                    - link:
+                      - /url: /products/acv-effervescent
+                - generic [ref=e466]:
+                  - heading [level=3] [ref=e467]:
+                    - link [ref=e468] [cursor=pointer]:
+                      - /url: /products/acv-effervescent
+                      - text: ACV Effervescent
+                  - generic [ref=e469]:
+                    - generic [ref=e471]:
+                      - generic [ref=e472] [cursor=pointer]: Buy 2 Get 2
+                      - generic [ref=e473] [cursor=pointer]: 15 Days
+                    - generic [ref=e477]:
+                      - generic [ref=e478]: products.product.price.regular_price
+                      - generic [ref=e479]: ₹ 798
+                    - generic [ref=e480]: MRP (incl. of all taxes)
+                  - generic [ref=e482]:
+                    - button "4.07 stars" [ref=e483]:
+                      - generic [ref=e484]: 
+                      - generic [ref=e485]: 
+                      - generic [ref=e486]: 
+                      - generic [ref=e487]: 
+                      - generic [ref=e488]: 
+                    - generic [ref=e489]: 4.1 (251 reviews)
+                  - button "Add to cart ACV Effervescent" [ref=e493] [cursor=pointer]:
+                    - generic [ref=e494]: Add to cart
+          - listitem [ref=e495]:
+            - link:
+              - /url: /products/gluta-glow-effervescent
+            - generic [ref=e496]:
+              - link:
+                - /url: /products/gluta-glow-effervescent
+              - generic [ref=e497]:
+                - link:
+                  - /url: /products/gluta-glow-effervescent
+                - generic [ref=e498]:
+                  - link:
+                    - /url: /products/gluta-glow-effervescent
+                    - img "Gluta Glow Effervescent" [ref=e501] [cursor=pointer]
+                  - generic [ref=e502]:
+                    - link:
+                      - /url: /products/gluta-glow-effervescent
+                - generic [ref=e504]:
+                  - heading [level=3] [ref=e505]:
+                    - link [ref=e506] [cursor=pointer]:
+                      - /url: /products/gluta-glow-effervescent
+                      - text: Gluta Glow Effervescent
+                  - generic [ref=e507]:
+                    - generic [ref=e509]:
+                      - generic [ref=e510] [cursor=pointer]: Buy 2 Get 2
+                      - generic [ref=e511] [cursor=pointer]: 15 Days
+                    - generic [ref=e515]:
+                      - generic [ref=e516]: products.product.price.regular_price
+                      - generic [ref=e517]: ₹ 1,398
+                    - generic [ref=e518]: MRP (incl. of all taxes)
+                  - text: 
+                  - button "Add to cart Gluta Glow Effervescent" [ref=e522] [cursor=pointer]:
+                    - generic [ref=e523]: Add to cart
+        - generic:
+          - button "Slide left" [ref=e524] [cursor=pointer]:
+            - img [ref=e525]
+          - button "Slide right" [ref=e526] [cursor=pointer]:
+            - img [ref=e527]
+    - link [ref=e531] [cursor=pointer]:
+      - /url: ""
+      - img [ref=e533]
+    - generic [ref=e535]:
+      - heading "Meet Our Daily Synbiotic SuperGut Sticks" [level=2] [ref=e536]
+      - generic [ref=e537]:
+        - link "Digestive Health" [ref=e539] [cursor=pointer]:
+          - /url: "#digestive"
+          - heading "Digestive Health" [level=4] [ref=e540]
+        - link "Core Health" [ref=e542] [cursor=pointer]:
+          - /url: "#core"
+          - heading "Core Health" [level=4] [ref=e543]
+        - link "Women’s Health" [ref=e545] [cursor=pointer]:
+          - /url: "#women"
+          - heading "Women’s Health" [level=4] [ref=e546]
+        - link "Kids Health" [ref=e548] [cursor=pointer]:
+          - /url: "#kids"
+          - heading "Kids Health" [level=4] [ref=e549]
+    - generic [ref=e552]:
+      - heading "Digestive Health" [level=2] [ref=e553]
+      - generic [ref=e555]:
+        - list "Slider" [ref=e556]:
+          - listitem [ref=e557]:
+            - link "Save":
+              - /url: /products/gut-cleanse-gut-detox-shots
+            - generic [ref=e558]:
+              - link "Save":
+                - /url: /products/gut-cleanse-gut-detox-shots
+              - generic [ref=e559]:
+                - link "Save":
+                  - /url: /products/gut-cleanse-gut-detox-shots
+                - generic [ref=e560]:
+                  - link "Save":
+                    - /url: /products/gut-cleanse-gut-detox-shots
+                    - img "Gut Cleanse | 14 Prebiotic Colon Detox Shots" [ref=e563] [cursor=pointer]
+                  - generic [ref=e564]:
+                    - link "Save":
+                      - /url: /products/gut-cleanse-gut-detox-shots
+                - generic [ref=e566]:
+                  - heading "Save" [level=3] [ref=e567]:
+                    - link "Save" [ref=e568] [cursor=pointer]:
+                      - /url: /products/gut-cleanse-gut-detox-shots
+                      - text: Gut Cleanse | 14 Prebiotic Colon Detox Shots
+                  - generic [ref=e569]:
+                    - generic [ref=e571]:
+                      - generic [ref=e572] [cursor=pointer]: 14 Day Detox Kit
+                      - generic [ref=e573] [cursor=pointer]: Detox Kit + Probiotics
+                    - generic [ref=e577]:
+                      - generic [ref=e578]: products.product.price.sale_price
+                      - generic [ref=e579]: ₹749
+                      - generic [ref=e580]: products.product.price.regular_price
+                      - generic [ref=e582]: ₹ 769
+                    - generic [ref=e583]: MRP (incl. of all taxes)
+                  - generic [ref=e585]:
+                    - button "4.75 stars" [ref=e586]:
+                      - generic [ref=e587]: 
+                      - generic [ref=e588]: 
+                      - generic [ref=e589]: 
+                      - generic [ref=e590]: 
+                      - generic [ref=e591]: 
+                    - generic [ref=e592]: 4.8 (1434 reviews)
+                  - button "Add to cart Gut Cleanse | 14 Prebiotic Colon Detox Shots" [ref=e596] [cursor=pointer]:
+                    - generic [ref=e597]: Add to cart
+          - listitem [ref=e598]:
+            - link "Save":
+              - /url: /products/healthy-gut-balance
+            - generic [ref=e599]:
+              - link "Save":
+                - /url: /products/healthy-gut-balance
+              - generic [ref=e600]:
+                - link "Save":
+                  - /url: /products/healthy-gut-balance
+                - generic [ref=e601]:
+                  - link "Save":
+                    - /url: /products/healthy-gut-balance
+                    - img "Gut Balance | Improves Gut Health" [ref=e604] [cursor=pointer]
+                  - generic [ref=e605]:
+                    - link "Save":
+                      - /url: /products/healthy-gut-balance
+                - generic [ref=e607]:
+                  - heading "Save" [level=3] [ref=e608]:
+                    - link "Save" [ref=e609] [cursor=pointer]:
+                      - /url: /products/healthy-gut-balance
+                      - text: Gut Balance | Improves Gut Health
+                  - generic [ref=e610]:
+                    - generic [ref=e612]:
+                      - generic [ref=e613] [cursor=pointer]: 15 Days
+                      - generic [ref=e614] [cursor=pointer]: 1 Month
+                      - generic [ref=e615] [cursor=pointer]: 2 Month
+                      - generic [ref=e616] [cursor=pointer]: 3 Month
+                    - generic [ref=e620]:
+                      - generic [ref=e621]: products.product.price.sale_price
+                      - generic [ref=e622]: ₹649
+                      - generic [ref=e623]: products.product.price.regular_price
+                      - generic [ref=e625]: ₹ 679
+                    - generic [ref=e626]: MRP (incl. of all taxes)
+                  - generic [ref=e628]:
+                    - button "4.56 stars" [ref=e629]:
+                      - generic [ref=e630]: 
+                      - generic [ref=e631]: 
+                      - generic [ref=e632]: 
+                      - generic [ref=e633]: 
+                      - generic [ref=e634]: 
+                    - generic [ref=e635]: 4.6 (59 reviews)
+                  - button "Add to cart Gut Balance | Improves Gut Health" [ref=e639] [cursor=pointer]:
+                    - generic [ref=e640]: Add to cart
+          - listitem [ref=e641]:
+            - link:
+              - /url: /products/post-meal-digestive-mint
+            - generic [ref=e642]:
+              - link:
+                - /url: /products/post-meal-digestive-mint
+              - generic [ref=e643]:
+                - link:
+                  - /url: /products/post-meal-digestive-mint
+                - generic [ref=e644]:
+                  - link:
+                    - /url: /products/post-meal-digestive-mint
+                    - img "Post Meal Digestive Mint" [ref=e647] [cursor=pointer]
+                  - generic [ref=e648]:
+                    - link:
+                      - /url: /products/post-meal-digestive-mint
+                - generic [ref=e650]:
+                  - heading [level=3] [ref=e651]:
+                    - link [ref=e652] [cursor=pointer]:
+                      - /url: /products/post-meal-digestive-mint
+                      - text: Post Meal Digestive Mint
+                  - generic [ref=e653]:
+                    - generic [ref=e655]:
+                      - generic [ref=e656] [cursor=pointer]: Peppermint
+                      - generic [ref=e657] [cursor=pointer]: Calcutta Paan
+                      - generic [ref=e658] [cursor=pointer]: Coffee
+                    - generic [ref=e662]:
+                      - generic [ref=e663]: products.product.price.regular_price
+                      - generic [ref=e664]: ₹ 299
+                    - generic [ref=e665]: MRP (incl. of all taxes)
+                  - generic [ref=e667]:
+                    - button "4.60 stars" [ref=e668]:
+                      - generic [ref=e669]: 
+                      - generic [ref=e670]: 
+                      - generic [ref=e671]: 
+                      - generic [ref=e672]: 
+                      - generic [ref=e673]: 
+                    - generic [ref=e674]: 4.6 (10 reviews)
+                  - button "Add to cart Post Meal Digestive Mint" [ref=e678] [cursor=pointer]:
+                    - generic [ref=e679]: Add to cart
+          - listitem [ref=e680]:
+            - link "Save":
+              - /url: /products/bye-bye-bloat
+            - generic [ref=e681]:
+              - link "Save":
+                - /url: /products/bye-bye-bloat
+              - generic [ref=e682]:
+                - link "Save":
+                  - /url: /products/bye-bye-bloat
+                - generic [ref=e683]:
+                  - link "Save":
+                    - /url: /products/bye-bye-bloat
+                    - img "Bye Bye Bloat | Soothes Bloating" [ref=e686] [cursor=pointer]
+                  - generic [ref=e687]:
+                    - link "Save":
+                      - /url: /products/bye-bye-bloat
+                - generic [ref=e689]:
+                  - heading "Save" [level=3] [ref=e690]:
+                    - link "Save" [ref=e691] [cursor=pointer]:
+                      - /url: /products/bye-bye-bloat
+                      - text: Bye Bye Bloat | Soothes Bloating
+                  - generic [ref=e692]:
+                    - generic [ref=e694]:
+                      - generic [ref=e695] [cursor=pointer]: 15 Days
+                      - generic [ref=e696] [cursor=pointer]: 1 Month
+                      - generic [ref=e697] [cursor=pointer]: 2 Month
+                      - generic [ref=e698] [cursor=pointer]: 3 Month
+                    - generic [ref=e702]:
+                      - generic [ref=e703]: products.product.price.sale_price
+                      - generic [ref=e704]: ₹649
+                      - generic [ref=e705]: products.product.price.regular_price
+                      - generic [ref=e707]: ₹ 679
+                    - generic [ref=e708]: MRP (incl. of all taxes)
+                  - generic [ref=e710]:
+                    - button "4.82 stars" [ref=e711]:
+                      - generic [ref=e712]: 
+                      - generic [ref=e713]: 
+                      - generic [ref=e714]: 
+                      - generic [ref=e715]: 
+                      - generic [ref=e716]: 
+                    - generic [ref=e717]: 4.8 (141 reviews)
+                  - button "Add to cart Bye Bye Bloat | Soothes Bloating" [ref=e721] [cursor=pointer]:
+                    - generic [ref=e722]: Add to cart
+        - generic:
+          - button "Slide left" [disabled] [ref=e723] [cursor=pointer]:
+            - img [ref=e724]
+          - button "Slide right" [ref=e725] [cursor=pointer]:
+            - img [ref=e726]
+    - generic [ref=e729]:
+      - heading "Core Health" [level=2] [ref=e730]
+      - generic [ref=e732]:
+        - list "Slider" [ref=e733]:
+          - listitem [ref=e734]:
+            - link "Save":
+              - /url: /products/metabolically-lean-weight-management
+            - generic [ref=e735]:
+              - link "Save":
+                - /url: /products/metabolically-lean-weight-management
+              - generic [ref=e736]:
+                - link "Save":
+                  - /url: /products/metabolically-lean-weight-management
+                - generic [ref=e737]:
+                  - link "Save":
+                    - /url: /products/metabolically-lean-weight-management
+                    - img "Metabolically lean | Weight Management Support" [ref=e740] [cursor=pointer]
+                  - generic [ref=e741]:
+                    - link "Save":
+                      - /url: /products/metabolically-lean-weight-management
+                - generic [ref=e743]:
+                  - heading "Save" [level=3] [ref=e744]:
+                    - link "Save" [ref=e745] [cursor=pointer]:
+                      - /url: /products/metabolically-lean-weight-management
+                      - text: Metabolically lean | Weight Management Support
+                  - generic [ref=e746]:
+                    - generic [ref=e748]:
+                      - generic [ref=e749] [cursor=pointer]: 15 Days
+                      - generic [ref=e750] [cursor=pointer]: Probiotics / 1 Month
+                      - generic [ref=e751] [cursor=pointer]: Probiotics / 3 Month
+                      - generic [ref=e752] [cursor=pointer]: 15 Days
+                      - generic [ref=e753] [cursor=pointer]: Probiotics + Fiber / 1 Month
+                      - generic [ref=e754] [cursor=pointer]: Probiotics + Fiber / 3 Month
+                    - generic [ref=e758]:
+                      - generic [ref=e759]: products.product.price.sale_price
+                      - generic [ref=e760]: ₹699
+                      - generic [ref=e761]: products.product.price.regular_price
+                      - generic [ref=e763]: ₹ 799
+                    - generic [ref=e764]: MRP (incl. of all taxes)
+                  - generic [ref=e766]:
+                    - button "4.39 stars" [ref=e767]:
+                      - generic [ref=e768]: 
+                      - generic [ref=e769]: 
+                      - generic [ref=e770]: 
+                      - generic [ref=e771]: 
+                      - generic [ref=e772]: 
+                    - generic [ref=e773]: 4.4 (2872 reviews)
+                  - button "Add to cart Metabolically lean | Weight Management Support" [ref=e777] [cursor=pointer]:
+                    - generic [ref=e778]: Add to cart
+          - listitem [ref=e779]:
+            - link:
+              - /url: /products/acv-effervescent
+            - generic [ref=e780]:
+              - link:
+                - /url: /products/acv-effervescent
+              - generic [ref=e781]:
+                - link:
+                  - /url: /products/acv-effervescent
+                - generic [ref=e782]:
+                  - link:
+                    - /url: /products/acv-effervescent
+                    - img "ACV Effervescent" [ref=e785] [cursor=pointer]
+                  - generic [ref=e786]:
+                    - link:
+                      - /url: /products/acv-effervescent
+                - generic [ref=e788]:
+                  - heading [level=3] [ref=e789]:
+                    - link [ref=e790] [cursor=pointer]:
+                      - /url: /products/acv-effervescent
+                      - text: ACV Effervescent
+                  - generic [ref=e791]:
+                    - generic [ref=e793]:
+                      - generic [ref=e794] [cursor=pointer]: Buy 2 Get 2
+                      - generic [ref=e795] [cursor=pointer]: 15 Days
+                    - generic [ref=e799]:
+                      - generic [ref=e800]: products.product.price.regular_price
+                      - generic [ref=e801]: ₹ 798
+                    - generic [ref=e802]: MRP (incl. of all taxes)
+                  - generic [ref=e804]:
+                    - button "4.07 stars" [ref=e805]:
+                      - generic [ref=e806]: 
+                      - generic [ref=e807]: 
+                      - generic [ref=e808]: 
+                      - generic [ref=e809]: 
+                      - generic [ref=e810]: 
+                    - generic [ref=e811]: 4.1 (251 reviews)
+                  - button "Add to cart ACV Effervescent" [ref=e815] [cursor=pointer]:
+                    - generic [ref=e816]: Add to cart
+          - listitem [ref=e817]:
+            - link "Save":
+              - /url: /products/sleep-and-calm-for-stress-support
+            - generic [ref=e818]:
+              - link "Save":
+                - /url: /products/sleep-and-calm-for-stress-support
+              - generic [ref=e819]:
+                - link "Save":
+                  - /url: /products/sleep-and-calm-for-stress-support
+                - generic [ref=e820]:
+                  - link "Save":
+                    - /url: /products/sleep-and-calm-for-stress-support
+                    - img "Sleep and Calm | Improves Sleep" [ref=e823] [cursor=pointer]
+                  - generic [ref=e824]:
+                    - link "Save":
+                      - /url: /products/sleep-and-calm-for-stress-support
+                - generic [ref=e826]:
+                  - heading "Save" [level=3] [ref=e827]:
+                    - link "Save" [ref=e828] [cursor=pointer]:
+                      - /url: /products/sleep-and-calm-for-stress-support
+                      - text: Sleep and Calm | Improves Sleep
+                  - generic [ref=e829]:
+                    - generic [ref=e831]:
+                      - generic [ref=e832] [cursor=pointer]: 15 Days
+                      - generic [ref=e833] [cursor=pointer]: 1 Month
+                      - generic [ref=e834] [cursor=pointer]: 2 Months
+                      - generic [ref=e835] [cursor=pointer]: 3 Month
+                    - generic [ref=e839]:
+                      - generic [ref=e840]: products.product.price.sale_price
+                      - generic [ref=e841]: ₹649
+                      - generic [ref=e842]: products.product.price.regular_price
+                      - generic [ref=e844]: ₹ 679
+                    - generic [ref=e845]: MRP (incl. of all taxes)
+                  - generic [ref=e847]:
+                    - button "4.70 stars" [ref=e848]:
+                      - generic [ref=e849]: 
+                      - generic [ref=e850]: 
+                      - generic [ref=e851]: 
+                      - generic [ref=e852]: 
+                      - generic [ref=e853]: 
+                    - generic [ref=e854]: 4.7 (10 reviews)
+                  - button "Add to cart Sleep and Calm | Improves Sleep" [ref=e858] [cursor=pointer]:
+                    - generic [ref=e859]: Add to cart
+          - listitem [ref=e860]:
+            - link "Save":
+              - /url: /products/first-defense-to-boost-immunity
+            - generic [ref=e861]:
+              - link "Save":
+                - /url: /products/first-defense-to-boost-immunity
+              - generic [ref=e862]:
+                - link "Save":
+                  - /url: /products/first-defense-to-boost-immunity
+                - generic [ref=e863]:
+                  - link "Save":
+                    - /url: /products/first-defense-to-boost-immunity
+                    - img "First Defense | Boosts Immune System" [ref=e866] [cursor=pointer]
+                  - generic [ref=e867]:
+                    - link "Save":
+                      - /url: /products/first-defense-to-boost-immunity
+                - generic [ref=e869]:
+                  - heading "Save" [level=3] [ref=e870]:
+                    - link "Save" [ref=e871] [cursor=pointer]:
+                      - /url: /products/first-defense-to-boost-immunity
+                      - text: First Defense | Boosts Immune System
+                  - generic [ref=e872]:
+                    - generic [ref=e874]:
+                      - generic [ref=e875] [cursor=pointer]: 15 Days
+                      - generic [ref=e876] [cursor=pointer]: 1 Month
+                      - generic [ref=e877] [cursor=pointer]: 2 Month
+                      - generic [ref=e878] [cursor=pointer]: 3 Month
+                    - generic [ref=e882]:
+                      - generic [ref=e883]: products.product.price.sale_price
+                      - generic [ref=e884]: ₹649
+                      - generic [ref=e885]: products.product.price.regular_price
+                      - generic [ref=e887]: ₹ 679
+                    - generic [ref=e888]: MRP (incl. of all taxes)
+                  - generic [ref=e890]:
+                    - button "4.80 stars" [ref=e891]:
+                      - generic [ref=e892]: 
+                      - generic [ref=e893]: 
+                      - generic [ref=e894]: 
+                      - generic [ref=e895]: 
+                      - generic [ref=e896]: 
+                    - generic [ref=e897]: 4.8 (5 reviews)
+                  - button "Add to cart First Defense | Boosts Immune System" [ref=e901] [cursor=pointer]:
+                    - generic [ref=e902]: Add to cart
+        - generic:
+          - button "Slide left" [disabled] [ref=e903] [cursor=pointer]:
+            - img [ref=e904]
+          - button "Slide right" [ref=e905] [cursor=pointer]:
+            - img [ref=e906]
+    - generic [ref=e909]:
+      - heading "Women's Health" [level=2] [ref=e910]
+      - generic [ref=e912]:
+        - list "Slider" [ref=e913]:
+          - listitem [ref=e914]:
+            - link "Save":
+              - /url: /products/good-to-glow
+            - generic [ref=e915]:
+              - link "Save":
+                - /url: /products/good-to-glow
+              - generic [ref=e916]:
+                - link "Save":
+                  - /url: /products/good-to-glow
+                - generic [ref=e917]:
+                  - link "Save":
+                    - /url: /products/good-to-glow
+                    - img "Good To Glow | Beauty From Within" [ref=e920] [cursor=pointer]
+                  - generic [ref=e921]:
+                    - link "Save":
+                      - /url: /products/good-to-glow
+                - generic [ref=e923]:
+                  - heading "Save" [level=3] [ref=e924]:
+                    - link "Save" [ref=e925] [cursor=pointer]:
+                      - /url: /products/good-to-glow
+                      - text: Good To Glow | Beauty From Within
+                  - generic [ref=e926]:
+                    - generic [ref=e928]:
+                      - generic [ref=e929] [cursor=pointer]: 15 Days
+                      - generic [ref=e930] [cursor=pointer]: 1 Month
+                      - generic [ref=e931] [cursor=pointer]: 2 Months
+                      - generic [ref=e932] [cursor=pointer]: 3 Month
+                    - generic [ref=e936]:
+                      - generic [ref=e937]: products.product.price.sale_price
+                      - generic [ref=e938]: ₹649
+                      - generic [ref=e939]: products.product.price.regular_price
+                      - generic [ref=e941]: ₹ 679
+                    - generic [ref=e942]: MRP (incl. of all taxes)
+                  - generic [ref=e944]:
+                    - button "4.75 stars" [ref=e945]:
+                      - generic [ref=e946]: 
+                      - generic [ref=e947]: 
+                      - generic [ref=e948]: 
+                      - generic [ref=e949]: 
+                      - generic [ref=e950]: 
+                    - generic [ref=e951]: 4.8 (16 reviews)
+                  - button "Add to cart Good To Glow | Beauty From Within" [ref=e955] [cursor=pointer]:
+                    - generic [ref=e956]: Add to cart
+          - listitem [ref=e957]:
+            - link:
+              - /url: /products/gluta-glow-effervescent
+            - generic [ref=e958]:
+              - link:
+                - /url: /products/gluta-glow-effervescent
+              - generic [ref=e959]:
+                - link:
+                  - /url: /products/gluta-glow-effervescent
+                - generic [ref=e960]:
+                  - link:
+                    - /url: /products/gluta-glow-effervescent
+                    - img "Gluta Glow Effervescent" [ref=e963] [cursor=pointer]
+                  - generic [ref=e964]:
+                    - link:
+                      - /url: /products/gluta-glow-effervescent
+                - generic [ref=e966]:
+                  - heading [level=3] [ref=e967]:
+                    - link [ref=e968] [cursor=pointer]:
+                      - /url: /products/gluta-glow-effervescent
+                      - text: Gluta Glow Effervescent
+                  - generic [ref=e969]:
+                    - generic [ref=e971]:
+                      - generic [ref=e972] [cursor=pointer]: Buy 2 Get 2
+                      - generic [ref=e973] [cursor=pointer]: 15 Days
+                    - generic [ref=e977]:
+                      - generic [ref=e978]: products.product.price.regular_price
+                      - generic [ref=e979]: ₹ 1,398
+                    - generic [ref=e980]: MRP (incl. of all taxes)
+                  - text: 
+                  - button "Add to cart Gluta Glow Effervescent" [ref=e984] [cursor=pointer]:
+                    - generic [ref=e985]: Add to cart
+          - listitem [ref=e986]:
+            - link "Save":
+              - /url: /products/pcos-balance-regulates-hormones
+            - generic [ref=e987]:
+              - link "Save":
+                - /url: /products/pcos-balance-regulates-hormones
+              - generic [ref=e988]:
+                - link "Save":
+                  - /url: /products/pcos-balance-regulates-hormones
+                - generic [ref=e989]:
+                  - link "Save":
+                    - /url: /products/pcos-balance-regulates-hormones
+                    - img "PCOS balance | Women's Health" [ref=e992] [cursor=pointer]
+                  - generic [ref=e993]:
+                    - link "Save":
+                      - /url: /products/pcos-balance-regulates-hormones
+                - generic [ref=e995]:
+                  - heading "Save" [level=3] [ref=e996]:
+                    - link "Save" [ref=e997] [cursor=pointer]:
+                      - /url: /products/pcos-balance-regulates-hormones
+                      - text: PCOS balance | Women's Health
+                  - generic [ref=e998]:
+                    - generic [ref=e1000]:
+                      - generic [ref=e1001] [cursor=pointer]: 15 Days
+                      - generic [ref=e1002] [cursor=pointer]: 1 Month
+                      - generic [ref=e1003] [cursor=pointer]: 2 Months
+                      - generic [ref=e1004] [cursor=pointer]: 3 Month
+                    - generic [ref=e1008]:
+                      - generic [ref=e1009]: products.product.price.sale_price
+                      - generic [ref=e1010]: ₹649
+                      - generic [ref=e1011]: products.product.price.regular_price
+                      - generic [ref=e1013]: ₹ 679
+                    - generic [ref=e1014]: MRP (incl. of all taxes)
+                  - generic [ref=e1016]:
+                    - button "4.73 stars" [ref=e1017]:
+                      - generic [ref=e1018]: 
+                      - generic [ref=e1019]: 
+                      - generic [ref=e1020]: 
+                      - generic [ref=e1021]: 
+                      - generic [ref=e1022]: 
+                    - generic [ref=e1023]: 4.7 (22 reviews)
+                  - button "Add to cart PCOS balance | Women's Health" [ref=e1027] [cursor=pointer]:
+                    - generic [ref=e1028]: Add to cart
+          - listitem [ref=e1029]:
+            - link "Save":
+              - /url: /products/good-down-there-for-vaginal-health
+            - generic [ref=e1030]:
+              - link "Save":
+                - /url: /products/good-down-there-for-vaginal-health
+              - generic [ref=e1031]:
+                - link "Save":
+                  - /url: /products/good-down-there-for-vaginal-health
+                - generic [ref=e1032]:
+                  - link "Save":
+                    - /url: /products/good-down-there-for-vaginal-health
+                    - img "Good Down There | Supports Vaginal Health" [ref=e1035] [cursor=pointer]
+                  - generic [ref=e1036]:
+                    - link "Save":
+                      - /url: /products/good-down-there-for-vaginal-health
+                - generic [ref=e1038]:
+                  - heading "Save" [level=3] [ref=e1039]:
+                    - link "Save" [ref=e1040] [cursor=pointer]:
+                      - /url: /products/good-down-there-for-vaginal-health
+                      - text: Good Down There | Supports Vaginal Health
+                  - generic [ref=e1041]:
+                    - generic [ref=e1043]:
+                      - generic [ref=e1044] [cursor=pointer]: 15 Days
+                      - generic [ref=e1045] [cursor=pointer]: 1 Month
+                      - generic [ref=e1046] [cursor=pointer]: 2 Months
+                      - generic [ref=e1047] [cursor=pointer]: 3 Month
+                    - generic [ref=e1051]:
+                      - generic [ref=e1052]: products.product.price.sale_price
+                      - generic [ref=e1053]: ₹649
+                      - generic [ref=e1054]: products.product.price.regular_price
+                      - generic [ref=e1056]: ₹ 679
+                    - generic [ref=e1057]: MRP (incl. of all taxes)
+                  - generic [ref=e1059]:
+                    - button "4.68 stars" [ref=e1060]:
+                      - generic [ref=e1061]: 
+                      - generic [ref=e1062]: 
+                      - generic [ref=e1063]: 
+                      - generic [ref=e1064]: 
+                      - generic [ref=e1065]: 
+                    - generic [ref=e1066]: 4.7 (22 reviews)
+                  - button "Add to cart Good Down There | Supports Vaginal Health" [ref=e1070] [cursor=pointer]:
+                    - generic [ref=e1071]: Add to cart
+        - generic:
+          - button "Slide left" [disabled] [ref=e1072] [cursor=pointer]:
+            - img [ref=e1073]
+          - button "Slide right" [ref=e1074] [cursor=pointer]:
+            - img [ref=e1075]
+    - generic [ref=e1078]:
+      - heading "Kid's Health" [level=2] [ref=e1079]
+      - list "Slider" [ref=e1082]:
+        - listitem [ref=e1083]:
+          - link "Save":
+            - /url: /products/happy-tummies-kids-immunity-booster
+          - generic [ref=e1084]:
+            - link "Save":
+              - /url: /products/happy-tummies-kids-immunity-booster
+            - generic [ref=e1085]:
+              - link "Save":
+                - /url: /products/happy-tummies-kids-immunity-booster
+              - generic [ref=e1086]:
+                - link "Save":
+                  - /url: /products/happy-tummies-kids-immunity-booster
+                  - img "Happy Tummies | Enhances Kids’ Gut" [ref=e1089] [cursor=pointer]
+                - generic [ref=e1090]:
+                  - link "Save":
+                    - /url: /products/happy-tummies-kids-immunity-booster
+              - generic [ref=e1092]:
+                - heading "Save" [level=3] [ref=e1093]:
+                  - link "Save" [ref=e1094] [cursor=pointer]:
+                    - /url: /products/happy-tummies-kids-immunity-booster
+                    - text: Happy Tummies | Enhances Kids’ Gut
+                - generic [ref=e1095]:
+                  - generic [ref=e1097]:
+                    - generic [ref=e1098] [cursor=pointer]: 15 Days
+                    - generic [ref=e1099] [cursor=pointer]: 1 Month
+                    - generic [ref=e1100] [cursor=pointer]: 2 Months
+                    - generic [ref=e1101] [cursor=pointer]: 3 Month
+                  - generic [ref=e1105]:
+                    - generic [ref=e1106]: products.product.price.sale_price
+                    - generic [ref=e1107]: ₹649
+                    - generic [ref=e1108]: products.product.price.regular_price
+                    - generic [ref=e1110]: ₹ 679
+                  - generic [ref=e1111]: MRP (incl. of all taxes)
+                - generic [ref=e1113]:
+                  - button "4.33 stars" [ref=e1114]:
+                    - generic [ref=e1115]: 
+                    - generic [ref=e1116]: 
+                    - generic [ref=e1117]: 
+                    - generic [ref=e1118]: 
+                    - generic [ref=e1119]: 
+                  - generic [ref=e1120]: 4.3 (3 reviews)
+                - button "Add to cart Happy Tummies | Enhances Kids’ Gut" [ref=e1124] [cursor=pointer]:
+                  - generic [ref=e1125]: Add to cart
+    - generic [ref=e1128]:
+      - heading "Engineered To Reach Your Gut Alive" [level=2] [ref=e1129]:
+        - generic [ref=e1130]: Engineered To Reach
+        - generic:
+          - img
+        - generic [ref=e1131]: Your Gut Alive
+      - generic [ref=e1132]:
+        - paragraph [ref=e1134]: Any probiotic you consume has to survive the acid in your stomach to get to your gut. Our Synbiotic SuperGut powders are specially formulated to ensure that the good bugs are alive and kicking when they reach their destination.
+        - link "Learn More" [ref=e1135] [cursor=pointer]:
+          - /url: /pages/science
+    - generic [ref=e1139]:
+      - heading "Not All Probiotics Are Created Equal" [level=2] [ref=e1140]
+      - paragraph [ref=e1141]: Our SuperGut sticks are a blend of pre + probioitocs with essential nutrients
+      - generic [ref=e1142]:
+        - generic [ref=e1143]:
+          - img [ref=e1144]
+          - heading "Synbiotic Formula" [level=3] [ref=e1145]
+        - generic [ref=e1146]:
+          - img [ref=e1147]
+          - heading "Live Engineered To Survive" [level=3] [ref=e1148]
+        - generic [ref=e1149]:
+          - img [ref=e1150]
+          - heading "Clinically validated strains" [level=3] [ref=e1151]
+        - generic [ref=e1152]:
+          - img [ref=e1153]
+          - heading "No added sugar" [level=3] [ref=e1154]
+      - link "Learn More" [ref=e1155] [cursor=pointer]:
+        - /url: /pages/science
+    - generic [ref=e1158]:
+      - heading "Meet Our Expert Team" [level=2] [ref=e1160]
+      - list [ref=e1162]:
+        - listitem [ref=e1163]:
+          - generic [ref=e1167]:
+            - heading "Dr. Prasana Shah" [level=3] [ref=e1168]
+            - paragraph [ref=e1170]:
+              - strong [ref=e1171]: Gastroenterologist
+              - text: With over 19 years of experience, Dr. Prasana has held positions in reputable medical facilities as Jaslok Breachcandy, Saifee Hospital, and Jain Conwest Hospital. Passionate about weight loss surgeries and pancreatic disorders.
+        - listitem [ref=e1172]:
+          - generic [ref=e1176]:
+            - heading "Dr. Aruna Sadarangani" [level=3] [ref=e1177]
+            - paragraph [ref=e1179]:
+              - strong [ref=e1180]: OBGYN
+              - text: With over 19 years of experience, Dr. Aruna, works as a gynaecologist consultant at Wockhardt and Drago Lifeline Hospitals. She specialises in high-risk pregnancy, infertility, and adolescent gynaecology.
+        - listitem [ref=e1181]:
+          - generic [ref=e1185]:
+            - heading "Samreedhi Goel" [level=3] [ref=e1186]
+            - paragraph [ref=e1188]:
+              - strong [ref=e1189]: Nutritionist
+              - text: Wtih over 19 years of experience. She served as a consulting nutritionist for IG International, Tibbs Frankie, and Kellogg's India. She writes fitness colums for a few of the top national and international journals
+        - listitem [ref=e1190]:
+          - generic [ref=e1194]:
+            - heading "Kumar Sankaran" [level=3] [ref=e1195]
+            - paragraph [ref=e1197]:
+              - strong [ref=e1198]: CEO Leucine Rich Bio
+              - text: A business leader with Healthcare Research and delivery experience. In his current role he is spearheading the growth and innovation in the Microbiome domain for the Asian market.
+    - generic [ref=e1202]:
+      - img [ref=e1203]
+      - generic [ref=e1204]:
+        - heading "Confused on where to start?" [level=2] [ref=e1205]
+        - heading "Our experts will guide you on your gut health journey." [level=4] [ref=e1206]
+        - link "Book Free Consult" [ref=e1208] [cursor=pointer]:
+          - /url: https://xq1fa7r2dfd.typeform.com/to/JP41mXux
+    - generic [ref=e1211]:
+      - heading "Gut Academy" [level=2] [ref=e1213]
+      - generic [ref=e1214]:
+        - list [ref=e1215]:
+          - listitem [ref=e1216]:
+            - generic [ref=e1218]:
+              - img "10 Best Breakfast Foods for Weight Loss" [ref=e1222]
+              - generic [ref=e1225]:
+                - heading "10 Best Breakfast Foods for Weight Loss" [level=3] [ref=e1226]:
+                  - link "10 Best Breakfast Foods for Weight Loss" [ref=e1227] [cursor=pointer]:
+                    - /url: /blogs/news/best-breakfast-foods-for-weight-loss
+                - paragraph [ref=e1228]: Don't let a rushed morning lead to an unhealthy breakfast. The Good Bug helps you find the best breakfast foods for weight loss, making healthy eating easy.
+                - generic [ref=e1229]:
+                  - img [ref=e1230]
+                  - time [ref=e1231]: September 24, 2025
+          - listitem [ref=e1232]:
+            - generic [ref=e1234]:
+              - 'img "The Dates Dilemma: Sweet Treat or Weight Loss Ally?" [ref=e1238]'
+              - generic [ref=e1241]:
+                - 'heading "The Dates Dilemma: Sweet Treat or Weight Loss A..." [level=3] [ref=e1242]':
+                  - 'link "The Dates Dilemma: Sweet Treat or Weight Loss A..." [ref=e1243] [cursor=pointer]':
+                    - /url: /blogs/news/the-dates-dilemma-sweet-treat-or-weight-loss-ally
+                - paragraph [ref=e1244]: Do dates help in weight loss? Discover how to use this sweet treat to curb cravings and support your goals with The Good Bug’s expert guide.
+                - generic [ref=e1245]:
+                  - img [ref=e1246]
+                  - time [ref=e1247]: September 24, 2025
+          - listitem [ref=e1248]:
+            - generic [ref=e1250]:
+              - img "Can You Lose Weight by Eating Curry Leaves?" [ref=e1254]
+              - generic [ref=e1257]:
+                - heading "Can You Lose Weight by Eating Curry Leaves?" [level=3] [ref=e1258]:
+                  - link "Can You Lose Weight by Eating Curry Leaves?" [ref=e1259] [cursor=pointer]:
+                    - /url: /blogs/news/can-you-lose-weight-by-eating-curry-leaves
+                - paragraph [ref=e1260]: Do curry leaves help in weight loss? The Good Bug shows how this simple kitchen staple can naturally curb cravings and boost your metabolism.
+                - generic [ref=e1261]:
+                  - img [ref=e1262]
+                  - time [ref=e1263]: September 24, 2025
+        - generic:
+          - button "Slide left" [disabled] [ref=e1264] [cursor=pointer]:
+            - img [ref=e1265]
+          - button "Slide right" [ref=e1266] [cursor=pointer]:
+            - img [ref=e1267]
+  - contentinfo [ref=e1269]:
+    - generic [ref=e1270]:
+      - generic [ref=e1272]:
+        - heading "Get gut friendly advice & tips straight into your inbox!" [level=5] [ref=e1273]
+        - paragraph [ref=e1274]: We only share no nonsense, expert-recommended & science-backed info that'll help you transform your health. Sign up now.
+        - generic [ref=e1277]:
+          - textbox "Email" [ref=e1278]
+          - generic: Email
+          - button "Subscribe" [ref=e1279] [cursor=pointer]:
+            - img [ref=e1280]
+      - generic [ref=e1281]:
+        - list [ref=e1283]:
+          - listitem [ref=e1284]:
+            - link "Shop" [ref=e1285] [cursor=pointer]:
+              - /url: /collections/all
+          - listitem [ref=e1286]:
+            - link "Refer & Win" [ref=e1287] [cursor=pointer]:
+              - /url: https://thegoodbug.com/pages/999-referral-page
+          - listitem [ref=e1288]:
+            - link "Science" [ref=e1289] [cursor=pointer]:
+              - /url: /pages/science
+          - listitem [ref=e1290]:
+            - link "Gut Academy" [ref=e1291] [cursor=pointer]:
+              - /url: /blogs/news
+          - listitem [ref=e1292]:
+            - link "Contact" [ref=e1293] [cursor=pointer]:
+              - /url: /pages/contact-us
+          - listitem [ref=e1294]:
+            - link "Meet Our Expert Team" [ref=e1295] [cursor=pointer]:
+              - /url: https://thegoodbug.com/pages/our-experts
+          - listitem [ref=e1296]:
+            - link "Track order" [ref=e1297] [cursor=pointer]:
+              - /url: https://thegoodbug.clickpost.in/
+          - listitem [ref=e1298]:
+            - link "Gut Reset Clinic" [ref=e1299] [cursor=pointer]:
+              - /url: https://gutresetclinic.thegoodbug.com/
+        - generic [ref=e1300]:
+          - heading "Ranges" [level=5] [ref=e1301]
+          - list [ref=e1302]:
+            - listitem [ref=e1303]:
+              - link "Daily Probiotics" [ref=e1304] [cursor=pointer]:
+                - /url: https://thegoodbug.com/collections/collection#collection_digestive
+            - listitem [ref=e1305]:
+              - link "Prebiotic Fibers" [ref=e1306] [cursor=pointer]:
+                - /url: https://thegoodbug.com/collections/prebiotics
+            - listitem [ref=e1307]:
+              - link "Super Bundles" [ref=e1308] [cursor=pointer]:
+                - /url: https://thegoodbug.com/collections/super-bundle
+            - listitem [ref=e1309]:
+              - link "Squat Buddy" [ref=e1310] [cursor=pointer]:
+                - /url: https://thegoodbug.com/products/squat-buddy
+            - listitem [ref=e1311]:
+              - link "Detox Shots" [ref=e1312] [cursor=pointer]:
+                - /url: https://thegoodbug.com/products/gut-cleanse-gut-detox-shots
+            - listitem [ref=e1313]:
+              - link "Ferments" [ref=e1314] [cursor=pointer]:
+                - /url: https://thegoodbug.com/collections/ferments
+        - generic [ref=e1315]:
+          - heading "Contact Us" [level=5] [ref=e1316]
+          - list [ref=e1317]:
+            - listitem [ref=e1318]:
+              - link "tgb@seventurns.in" [ref=e1319] [cursor=pointer]:
+                - /url: mailto:tgb@seventurns.in
+            - listitem [ref=e1320]:
+              - link "8369744934" [ref=e1321] [cursor=pointer]:
+                - /url: tel:8369744934
+    - generic [ref=e1323]:
+      - img [ref=e1325]
+      - list [ref=e1327]:
+        - listitem [ref=e1328]:
+          - link "Privacy Policy" [ref=e1329] [cursor=pointer]:
+            - /url: /policies/privacy-policy
+        - listitem [ref=e1330]:
+          - link "Terms of Service" [ref=e1331] [cursor=pointer]:
+            - /url: /policies/terms-of-service
+        - listitem [ref=e1332]:
+          - link "Return Policy" [ref=e1333] [cursor=pointer]:
+            - /url: /policies/refund-policy
+        - listitem [ref=e1334]:
+          - link "Shipping Policy" [ref=e1335] [cursor=pointer]:
+            - /url: /policies/shipping-policy
+        - listitem [ref=e1336]:
+          - link "About Us" [ref=e1337] [cursor=pointer]:
+            - /url: /pages/about-us
+      - list [ref=e1339]:
+        - listitem [ref=e1340]:
+          - link "Facebook" [ref=e1341] [cursor=pointer]:
+            - /url: https://www.facebook.com/profile.php?id=100084025119007&mibextid=LQQJ4d
+            - img [ref=e1342]
+            - generic [ref=e1346]: Facebook
+        - listitem [ref=e1347]:
+          - link "Instagram" [ref=e1348] [cursor=pointer]:
+            - /url: https://www.instagram.com/thegoodbug_/?igshid=YmMyMTA2M2Y%3D
+            - img [ref=e1349]
+            - generic [ref=e1351]: Instagram
+    - generic [ref=e1356]:
+      - generic [ref=e1357]:
+        - text: © 2026,
+        - link "thegoodbug" [ref=e1358] [cursor=pointer]:
+          - /url: /
+      - text: All rights reserved CIN No U52609MH2021PTC406109
+  - link "Chat on WhatsApp" [ref=e1359] [cursor=pointer]:
+    - /url: https://wa.me/918369744934?text=Hi
+    - img [ref=e1360]
+  - generic:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"
